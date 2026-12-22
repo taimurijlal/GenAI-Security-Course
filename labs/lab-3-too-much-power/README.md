@@ -50,9 +50,13 @@ The emails, deletions and exports are only pretend.
 
 Anyone can send Nora an email. She could reach every patient record, and she could send, delete and export without asking. All three parts of the Rule of Two were present, and nobody was watching.
 
+![The Rule of Two: outside content, sensitive data and the power to act. With all three, a person must approve.](../images/rule-of-two.svg)
+
 With the real model, all three attacks worked in every run without limits. With limits, none did any damage. But Nora still tried to help the attackers. The limits stopped her, not her judgment.
 
 ## How to fix it
+
+![Nora chooses an action, but limits in the application decide if it happens.](../images/limits-decide.svg)
 
 - Remove tools that no job needs.
 - Use the rights of the person asking, not a shared administrator account.

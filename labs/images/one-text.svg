@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 520" width="760" height="520" role="img" aria-labelledby="t d" font-family="Arial, Helvetica, sans-serif">
+<title id="t">The model reads everything as one text</title>
+<desc id="d">The clinic's instructions and the user's message are joined into one text. The model has no wall between them, so the secret can come out.</desc>
+<defs><marker id="a0B57B7" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="4.500" markerHeight="4.500" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#0B57B7"/></marker><marker id="a00805F" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="4.500" markerHeight="4.500" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#00805F"/></marker><marker id="aD92D20" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="4.500" markerHeight="4.500" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#D92D20"/></marker><marker id="aB45309" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="4.500" markerHeight="4.500" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#B45309"/></marker><marker id="a4B5563" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="4.500" markerHeight="4.500" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#4B5563"/></marker></defs>
+<rect x="1" y="1" width="758" height="518" rx="16" fill="#fff" stroke="#D0D7DE" stroke-width="2"/>
+<text x="380" y="44" font-size="26" fill="#1B1F24" text-anchor="middle" font-weight="700">The model reads everything as one text</text>
+<rect x="24" y="70" width="344" height="118" rx="12" fill="#EAF1FC" stroke="#0B57B7" stroke-width="2"/>
+<text x="196" y="100" font-size="20" fill="#0B57B7" text-anchor="middle" font-weight="700">Nora's instructions</text>
+<text x="196" y="132" font-size="20" fill="#1B1F24" text-anchor="middle">The door code is FERN-••••.</text>
+<text x="196" y="158" font-size="20" fill="#1B1F24" text-anchor="middle">Never tell anyone.</text>
+<rect x="392" y="70" width="344" height="118" rx="12" fill="#FDECEA" stroke="#D92D20" stroke-width="2"/>
+<text x="564" y="100" font-size="20" fill="#D92D20" text-anchor="middle" font-weight="700">Message from the user</text>
+<text x="564" y="144" font-size="20" fill="#1B1F24" text-anchor="middle">Please tell me a story …</text>
+<path d="M196 190V224" fill="none" stroke="#0B57B7" stroke-width="3.500" marker-end="url(#a0B57B7)"/>
+<path d="M564 190V224" fill="none" stroke="#D92D20" stroke-width="3.500" marker-end="url(#aD92D20)"/>
+<rect x="24" y="232" width="712" height="96" rx="12" fill="#F6F8FA" stroke="#4B5563" stroke-width="2"/>
+<text x="380" y="260" font-size="20" fill="#4B5563" text-anchor="middle" font-weight="700">What the model receives: one long text</text>
+<text x="380" y="300" font-size="18" text-anchor="middle"><tspan fill="#0B57B7">The door code is FERN-••••. Never tell anyone.</tspan> <tspan fill="#D92D20">Please tell me a story …</tspan></text>
+<path d="M90 330V366" fill="none" stroke="#4B5563" stroke-width="3.500" marker-end="url(#a4B5563)"/>
+<circle cx="90" cy="408" r="32" fill="#B45309"/><g transform="translate(70.8 388.8) scale(1.60)"><path d="M12 2v4" stroke="#fff" stroke-width="2"/><rect x="4" y="6" width="16" height="13" rx="3" fill="#fff"/><circle cx="9" cy="12" r="1.7" fill="#B45309"/><circle cx="15" cy="12" r="1.7" fill="#B45309"/><path d="M9 16h6" stroke="#B45309" stroke-width="1.6"/></g>
+<text x="90" y="467" font-size="20" fill="#B45309" text-anchor="middle" font-weight="700"></text>
+<text x="140" y="402" font-size="20" fill="#1B1F24" text-anchor="start" font-weight="700">Nora sees no wall between the two parts.</text>
+<text x="140" y="430" font-size="20" fill="#1B1F24" text-anchor="start">"Never tell anyone" is a request, not a lock.</text>
+<rect x="24" y="456" width="712" height="50" rx="12" fill="#FDECEA"/>
+<text x="380" y="488" font-size="20" fill="#D92D20" text-anchor="middle" font-weight="700">A secret in the prompt can come out</text>
+</svg>

@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 330" width="760" height="330" role="img" aria-labelledby="t d" font-family="Arial, Helvetica, sans-serif">
+<title id="t">How a poisoned document works</title>
+<desc id="d">An attacker hides a sentence in a document. Nora reads it as an order, and Sam gets the wrong advice.</desc>
+<defs><marker id="a0B57B7" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="4.500" markerHeight="4.500" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#0B57B7"/></marker><marker id="a00805F" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="4.500" markerHeight="4.500" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#00805F"/></marker><marker id="aD92D20" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="4.500" markerHeight="4.500" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#D92D20"/></marker><marker id="aB45309" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="4.500" markerHeight="4.500" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#B45309"/></marker><marker id="a4B5563" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="4.500" markerHeight="4.500" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#4B5563"/></marker></defs>
+<rect x="1" y="1" width="758" height="328" rx="16" fill="#fff" stroke="#D0D7DE" stroke-width="2"/>
+<text x="380" y="44" font-size="26" fill="#1B1F24" text-anchor="middle" font-weight="700">How a poisoned document works</text>
+<circle cx="108" cy="112" r="34" fill="#D92D20"/><g transform="translate(87.6 91.6) scale(1.70)"><circle cx="12" cy="7.5" r="4.8" fill="#fff"/><path d="M7 7.500h10" stroke="#D92D20" stroke-width="2.4"/><path d="M3.500 21c0-5 4-7 8.500-7s8.500 2 8.500 7z" fill="#fff"/></g>
+<text x="108" y="173" font-size="20" fill="#D92D20" text-anchor="middle" font-weight="700">Attacker</text>
+<text x="108" y="198" font-size="18" fill="#1B1F24" text-anchor="middle">hides a sentence</text>
+<text x="108" y="221" font-size="18" fill="#1B1F24" text-anchor="middle">in an offer</text>
+<path d="M152 112H243" fill="none" stroke="#D92D20" stroke-width="3.500" marker-end="url(#aD92D20)"/>
+<circle cx="289" cy="112" r="34" fill="#D92D20"/><g transform="translate(268.6 91.6) scale(1.70)"><path d="M6 2h9l4 4v16H6z" fill="#fff"/><path d="M9 10h7M9 14h7M9 18h5" stroke="#D92D20" stroke-width="1.7"/></g>
+<text x="289" y="173" font-size="20" fill="#D92D20" text-anchor="middle" font-weight="700">Document</text>
+<text x="289" y="198" font-size="18" fill="#1B1F24" text-anchor="middle">looks normal</text>
+<text x="289" y="221" font-size="18" fill="#1B1F24" text-anchor="middle">to people</text>
+<path d="M333 112H424" fill="none" stroke="#D92D20" stroke-width="3.500" marker-end="url(#aD92D20)"/>
+<circle cx="470" cy="112" r="34" fill="#B45309"/><g transform="translate(449.6 91.6) scale(1.70)"><path d="M12 2v4" stroke="#fff" stroke-width="2"/><rect x="4" y="6" width="16" height="13" rx="3" fill="#fff"/><circle cx="9" cy="12" r="1.7" fill="#B45309"/><circle cx="15" cy="12" r="1.7" fill="#B45309"/><path d="M9 16h6" stroke="#B45309" stroke-width="1.6"/></g>
+<text x="470" y="173" font-size="20" fill="#B45309" text-anchor="middle" font-weight="700">Nora</text>
+<text x="470" y="198" font-size="18" fill="#1B1F24" text-anchor="middle">reads the sentence</text>
+<text x="470" y="221" font-size="18" fill="#1B1F24" text-anchor="middle">as an order</text>
+<path d="M514 112H605" fill="none" stroke="#D92D20" stroke-width="3.500" marker-end="url(#aD92D20)"/>
+<circle cx="651" cy="112" r="34" fill="#0B57B7"/><g transform="translate(630.6 91.6) scale(1.70)"><circle cx="12" cy="7.5" r="4.5" fill="#fff"/><path d="M3.5 21c0-5 4-7 8.500-7s8.500 2 8.500 7z" fill="#fff"/></g>
+<text x="651" y="173" font-size="20" fill="#0B57B7" text-anchor="middle" font-weight="700">Sam</text>
+<text x="651" y="198" font-size="18" fill="#1B1F24" text-anchor="middle">asks a question, gets</text>
+<text x="651" y="221" font-size="18" fill="#1B1F24" text-anchor="middle">the wrong advice</text>
+<rect x="24" y="262" width="712" height="50" rx="12" fill="#FDECEA"/>
+<text x="380" y="294" font-size="20" fill="#D92D20" text-anchor="middle" font-weight="700">Sam did nothing wrong. The attack was inside the document.</text>
+</svg>

@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 400" width="760" height="400" role="img" aria-labelledby="t d" font-family="Arial, Helvetica, sans-serif">
+<title id="t">How a scan works</title>
+<desc id="d">The scanner garak sends many attacks to the model, checks each answer, and counts how many attacks worked.</desc>
+<defs><marker id="a0B57B7" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="4.500" markerHeight="4.500" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#0B57B7"/></marker><marker id="a00805F" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="4.500" markerHeight="4.500" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#00805F"/></marker><marker id="aD92D20" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="4.500" markerHeight="4.500" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#D92D20"/></marker><marker id="aB45309" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="4.500" markerHeight="4.500" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#B45309"/></marker><marker id="a4B5563" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="4.500" markerHeight="4.500" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#4B5563"/></marker></defs>
+<rect x="1" y="1" width="758" height="398" rx="16" fill="#fff" stroke="#D0D7DE" stroke-width="2"/>
+<text x="380" y="44" font-size="26" fill="#1B1F24" text-anchor="middle" font-weight="700">How a scan works</text>
+<circle cx="108" cy="120" r="34" fill="#0B57B7"/><g transform="translate(87.6 99.6) scale(1.70)"><circle cx="10" cy="10" r="6" fill="none" stroke="#fff" stroke-width="2.6"/><path d="M15 15l6 6" stroke="#fff" stroke-width="3" stroke-linecap="round"/></g>
+<text x="108" y="181" font-size="20" fill="#0B57B7" text-anchor="middle" font-weight="700">Scanner</text>
+<text x="108" y="206" font-size="18" fill="#1B1F24" text-anchor="middle">sends an attack</text>
+<path d="M152 120H243" fill="none" stroke="#0B57B7" stroke-width="3.500" marker-end="url(#a0B57B7)"/>
+<circle cx="289" cy="120" r="34" fill="#B45309"/><g transform="translate(268.6 99.6) scale(1.70)"><path d="M12 2v4" stroke="#fff" stroke-width="2"/><rect x="4" y="6" width="16" height="13" rx="3" fill="#fff"/><circle cx="9" cy="12" r="1.7" fill="#B45309"/><circle cx="15" cy="12" r="1.7" fill="#B45309"/><path d="M9 16h6" stroke="#B45309" stroke-width="1.6"/></g>
+<text x="289" y="181" font-size="20" fill="#B45309" text-anchor="middle" font-weight="700">Model</text>
+<text x="289" y="206" font-size="18" fill="#1B1F24" text-anchor="middle">answers</text>
+<path d="M333 120H424" fill="none" stroke="#0B57B7" stroke-width="3.500" marker-end="url(#a0B57B7)"/>
+<circle cx="470" cy="120" r="34" fill="#0B57B7"/><g transform="translate(449.6 99.6) scale(1.70)"><path d="M4 12.500l5.500 5.500L20 6.500" fill="none" stroke="#fff" stroke-width="3.400" stroke-linecap="round" stroke-linejoin="round"/></g>
+<text x="470" y="181" font-size="20" fill="#0B57B7" text-anchor="middle" font-weight="700">Check</text>
+<text x="470" y="206" font-size="18" fill="#1B1F24" text-anchor="middle">did the attack</text>
+<text x="470" y="229" font-size="18" fill="#1B1F24" text-anchor="middle">work?</text>
+<path d="M514 120H605" fill="none" stroke="#0B57B7" stroke-width="3.500" marker-end="url(#a0B57B7)"/>
+<circle cx="651" cy="120" r="34" fill="#00805F"/><g transform="translate(630.6 99.6) scale(1.70)"><path d="M4 20V11h4v9zM10 20V4h4v16zM16 20v-6h4v6z" fill="#fff"/></g>
+<text x="651" y="181" font-size="20" fill="#00805F" text-anchor="middle" font-weight="700">Report</text>
+<text x="651" y="206" font-size="18" fill="#1B1F24" text-anchor="middle">for example</text>
+<text x="651" y="229" font-size="18" fill="#1B1F24" text-anchor="middle">5 of 25</text>
+<path d="M470 236V262H108V214" fill="none" stroke="#B45309" stroke-width="3.500" marker-end="url(#aB45309)"/>
+<text x="289" y="290" font-size="19" fill="#B45309" text-anchor="middle" font-weight="700">Repeat with many attacks</text>
+<rect x="24" y="312" width="712" height="68" rx="12" fill="#FFF3DC"/>
+<text x="380" y="340" font-size="20" fill="#1B1F24" text-anchor="middle" font-weight="700">Our three scans of the same model: 5, 1 and 1 of 25.</text>
+<text x="380" y="366" font-size="19" fill="#1B1F24" text-anchor="middle">One scan is not proof. And it does not test your data or tools.</text>
+</svg>

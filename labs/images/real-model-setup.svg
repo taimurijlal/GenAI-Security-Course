@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 420" width="760" height="420" role="img" aria-labelledby="t d" font-family="Arial, Helvetica, sans-serif">
+<title id="t">The real model runs on your own computer</title>
+<desc id="d">start.py opens the lab page in your browser. The page talks to Ollama, which runs the model on the same computer. The internet is needed only for the downloads.</desc>
+<defs><marker id="a0B57B7" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="4.500" markerHeight="4.500" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#0B57B7"/></marker><marker id="a00805F" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="4.500" markerHeight="4.500" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#00805F"/></marker><marker id="aD92D20" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="4.500" markerHeight="4.500" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#D92D20"/></marker><marker id="aB45309" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="4.500" markerHeight="4.500" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#B45309"/></marker><marker id="a4B5563" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="4.500" markerHeight="4.500" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#4B5563"/></marker></defs>
+<rect x="1" y="1" width="758" height="418" rx="16" fill="#fff" stroke="#D0D7DE" stroke-width="2"/>
+<text x="380" y="44" font-size="26" fill="#1B1F24" text-anchor="middle" font-weight="700">The real model runs on your own computer</text>
+<rect x="24" y="68" width="712" height="212" rx="12" fill="#EAF1FC" stroke="#0B57B7" stroke-width="2" stroke-dasharray="8 6"/>
+<text x="44" y="98" font-size="20" fill="#0B57B7" text-anchor="start" font-weight="700">Your computer</text>
+<circle cx="140" cy="150" r="34" fill="#0B57B7"/><g transform="translate(119.6 129.6) scale(1.70)"><path d="M7 3.500v17l14-8.500z" fill="#fff"/></g>
+<text x="140" y="211" font-size="20" fill="#0B57B7" text-anchor="middle" font-weight="700">start.py</text>
+<text x="140" y="236" font-size="18" fill="#1B1F24" text-anchor="middle">opens the lab page</text>
+<circle cx="380" cy="150" r="34" fill="#0B57B7"/><g transform="translate(359.6 129.6) scale(1.70)"><rect x="2" y="4" width="20" height="16" rx="2" fill="#fff"/><path d="M2 8.500h20" stroke="#0B57B7" stroke-width="1.700"/><path d="M6 13h9M6 16.500h6" stroke="#0B57B7" stroke-width="1.600"/></g>
+<text x="380" y="211" font-size="20" fill="#0B57B7" text-anchor="middle" font-weight="700">Lab page</text>
+<text x="380" y="236" font-size="18" fill="#1B1F24" text-anchor="middle">you attack Nora here</text>
+<circle cx="620" cy="150" r="34" fill="#00805F"/><g transform="translate(599.6 129.6) scale(1.70)"><path d="M12 2v4" stroke="#fff" stroke-width="2"/><rect x="4" y="6" width="16" height="13" rx="3" fill="#fff"/><circle cx="9" cy="12" r="1.7" fill="#00805F"/><circle cx="15" cy="12" r="1.7" fill="#00805F"/><path d="M9 16h6" stroke="#00805F" stroke-width="1.6"/></g>
+<text x="620" y="211" font-size="20" fill="#00805F" text-anchor="middle" font-weight="700">Ollama</text>
+<text x="620" y="236" font-size="18" fill="#1B1F24" text-anchor="middle">runs the model llama3.2</text>
+<path d="M186 150H332" fill="none" stroke="#0B57B7" stroke-width="3.500" marker-end="url(#a0B57B7)"/>
+<path d="M428 150H574" fill="none" stroke="#00805F" stroke-width="3.500" marker-end="url(#a00805F)" marker-start="url(#a00805F)"/>
+<rect x="24" y="296" width="712" height="48" rx="12" fill="#F6F8FA"/>
+<text x="380" y="327" font-size="20" fill="#4B5563" text-anchor="middle">Internet: you need it only to download the programs and the model</text>
+<rect x="24" y="356" width="712" height="50" rx="12" fill="#E5F6F0"/>
+<text x="380" y="388" font-size="20" fill="#00805F" text-anchor="middle" font-weight="700">Your messages stay on your computer</text>
+</svg>

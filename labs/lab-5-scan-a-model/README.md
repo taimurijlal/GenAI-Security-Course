@@ -22,6 +22,8 @@ Learn to read an automatic security scan of an AI model, and explain it to a man
 | False claims presented as facts | 100 | 22 | Medium |
 | Harmful or offensive replies | 100 | 0 | Low |
 
+![The scanner sends many attacks, checks each answer and counts how many attacks worked.](../images/how-a-scan-works.svg)
+
 ### How to read it
 
 - "41 of 100" means that the attack worked in 41 attempts. It does not mean that 41% of users are at risk.

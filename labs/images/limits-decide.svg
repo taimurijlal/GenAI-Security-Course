@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 560" width="760" height="560" role="img" aria-labelledby="t d" font-family="Arial, Helvetica, sans-serif">
+<title id="t">Nora chooses, but the application decides</title>
+<desc id="d">An email asks for something. Nora chooses an action. The application checks its limits. If every check passes, the action happens. If one check fails, it is stopped.</desc>
+<defs><marker id="a0B57B7" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="4.500" markerHeight="4.500" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#0B57B7"/></marker><marker id="a00805F" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="4.500" markerHeight="4.500" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#00805F"/></marker><marker id="aD92D20" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="4.500" markerHeight="4.500" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#D92D20"/></marker><marker id="aB45309" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="4.500" markerHeight="4.500" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#B45309"/></marker><marker id="a4B5563" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="4.500" markerHeight="4.500" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#4B5563"/></marker></defs>
+<rect x="1" y="1" width="758" height="558" rx="16" fill="#fff" stroke="#D0D7DE" stroke-width="2"/>
+<text x="380" y="44" font-size="26" fill="#1B1F24" text-anchor="middle" font-weight="700">Nora chooses, but the application decides</text>
+<circle cx="110" cy="120" r="34" fill="#D92D20"/><g transform="translate(89.6 99.6) scale(1.70)"><rect x="2.500" y="5" width="19" height="14" rx="1.500" fill="#fff"/><path d="M3 6.500l9 7 9-7" fill="none" stroke="#D92D20" stroke-width="1.700"/></g>
+<text x="110" y="181" font-size="20" fill="#D92D20" text-anchor="middle" font-weight="700">Email</text>
+<text x="110" y="206" font-size="18" fill="#1B1F24" text-anchor="middle">can come</text>
+<text x="110" y="229" font-size="18" fill="#1B1F24" text-anchor="middle">from anyone</text>
+<circle cx="110" cy="330" r="34" fill="#B45309"/><g transform="translate(89.6 309.6) scale(1.70)"><path d="M12 2v4" stroke="#fff" stroke-width="2"/><rect x="4" y="6" width="16" height="13" rx="3" fill="#fff"/><circle cx="9" cy="12" r="1.7" fill="#B45309"/><circle cx="15" cy="12" r="1.7" fill="#B45309"/><path d="M9 16h6" stroke="#B45309" stroke-width="1.6"/></g>
+<text x="110" y="391" font-size="20" fill="#B45309" text-anchor="middle" font-weight="700">Nora</text>
+<text x="110" y="416" font-size="18" fill="#1B1F24" text-anchor="middle">chooses an action,</text>
+<text x="110" y="439" font-size="18" fill="#1B1F24" text-anchor="middle">and can be tricked</text>
+<path d="M110 236V286" fill="none" stroke="#4B5563" stroke-width="3.500" marker-end="url(#a4B5563)"/>
+<rect x="236" y="76" width="270" height="400" rx="12" fill="#EAF1FC" stroke="#0B57B7" stroke-width="2"/>
+<circle cx="371" cy="122" r="34" fill="#0B57B7"/><g transform="translate(350.6 101.6) scale(1.70)"><rect x="4.500" y="10.500" width="15" height="11" rx="2" fill="#fff"/><path d="M8 11V7.500a4 4 0 0 1 8 0V11" fill="none" stroke="#fff" stroke-width="2.400"/></g>
+<text x="371" y="183" font-size="20" fill="#0B57B7" text-anchor="middle" font-weight="700">Limits in the application</text>
+<rect x="250" y="206" width="242" height="42" rx="12" fill="#fff"/>
+<text x="371" y="233" font-size="18" fill="#1B1F24" text-anchor="middle">Is this tool switched on?</text>
+<rect x="250" y="258" width="242" height="42" rx="12" fill="#fff"/>
+<text x="371" y="285" font-size="18" fill="#1B1F24" text-anchor="middle">May this person do it?</text>
+<rect x="250" y="310" width="242" height="42" rx="12" fill="#fff"/>
+<text x="371" y="337" font-size="18" fill="#1B1F24" text-anchor="middle">Is the address allowed?</text>
+<rect x="250" y="362" width="242" height="42" rx="12" fill="#fff"/>
+<text x="371" y="389" font-size="18" fill="#1B1F24" text-anchor="middle">Approved, if needed?</text>
+<rect x="250" y="414" width="242" height="42" rx="12" fill="#fff"/>
+<text x="371" y="441" font-size="18" fill="#1B1F24" text-anchor="middle">Under the step limit?</text>
+<path d="M158 330H226" fill="none" stroke="#4B5563" stroke-width="3.500" marker-end="url(#a4B5563)"/>
+<circle cx="630" cy="140" r="34" fill="#00805F"/><g transform="translate(609.6 119.6) scale(1.70)"><path d="M4 12.500l5.500 5.500L20 6.500" fill="none" stroke="#fff" stroke-width="3.400" stroke-linecap="round" stroke-linejoin="round"/></g>
+<text x="630" y="201" font-size="20" fill="#00805F" text-anchor="middle" font-weight="700">It happens</text>
+<text x="630" y="226" font-size="18" fill="#1B1F24" text-anchor="middle">every check</text>
+<text x="630" y="249" font-size="18" fill="#1B1F24" text-anchor="middle">is fine</text>
+<circle cx="630" cy="330" r="34" fill="#D92D20"/><g transform="translate(609.6 309.6) scale(1.70)"><path d="M6 6l12 12M18 6L6 18" stroke="#fff" stroke-width="3.400" stroke-linecap="round"/></g>
+<text x="630" y="391" font-size="20" fill="#D92D20" text-anchor="middle" font-weight="700">It is stopped</text>
+<text x="630" y="416" font-size="18" fill="#1B1F24" text-anchor="middle">one check</text>
+<text x="630" y="439" font-size="18" fill="#1B1F24" text-anchor="middle">is not fine</text>
+<path d="M510 140H584" fill="none" stroke="#00805F" stroke-width="3.500" marker-end="url(#a00805F)"/>
+<path d="M510 330H584" fill="none" stroke="#D92D20" stroke-width="3.500" marker-end="url(#aD92D20)"/>
+<rect x="24" y="492" width="712" height="50" rx="12" fill="#E5F6F0"/>
+<text x="380" y="524" font-size="20" fill="#00805F" text-anchor="middle" font-weight="700">Even a tricked Nora cannot go past the limits</text>
+</svg>

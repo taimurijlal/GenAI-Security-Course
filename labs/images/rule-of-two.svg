@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 640" width="760" height="640" role="img" aria-labelledby="t d" font-family="Arial, Helvetica, sans-serif">
+<title id="t">The Rule of Two</title>
+<desc id="d">Three circles: Nora reads content from outside, reaches sensitive data, and can act. When all three come together, a person must approve.</desc>
+<defs><marker id="a0B57B7" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="4.500" markerHeight="4.500" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#0B57B7"/></marker><marker id="a00805F" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="4.500" markerHeight="4.500" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#00805F"/></marker><marker id="aD92D20" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="4.500" markerHeight="4.500" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#D92D20"/></marker><marker id="aB45309" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="4.500" markerHeight="4.500" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#B45309"/></marker><marker id="a4B5563" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="4.500" markerHeight="4.500" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#4B5563"/></marker></defs>
+<rect x="1" y="1" width="758" height="638" rx="16" fill="#fff" stroke="#D0D7DE" stroke-width="2"/>
+<text x="380" y="44" font-size="26" fill="#1B1F24" text-anchor="middle" font-weight="700">The Rule of Two</text>
+<circle cx="380" cy="210" r="146" fill="#D92D20" fill-opacity=".13" stroke="#D92D20" stroke-width="3"/>
+<circle cx="280" cy="370" r="146" fill="#0B57B7" fill-opacity=".13" stroke="#0B57B7" stroke-width="3"/>
+<circle cx="480" cy="370" r="146" fill="#B45309" fill-opacity=".13" stroke="#B45309" stroke-width="3"/>
+<text x="380" y="122" font-size="20" fill="#D92D20" text-anchor="middle" font-weight="700">Reads content</text>
+<text x="380" y="148" font-size="20" fill="#D92D20" text-anchor="middle" font-weight="700">from outside</text>
+<text x="380" y="176" font-size="18" fill="#1B1F24" text-anchor="middle">emails, offers</text>
+<text x="222" y="386" font-size="20" fill="#0B57B7" text-anchor="middle" font-weight="700">Reaches</text>
+<text x="222" y="412" font-size="20" fill="#0B57B7" text-anchor="middle" font-weight="700">sensitive data</text>
+<text x="222" y="440" font-size="18" fill="#1B1F24" text-anchor="middle">patient records</text>
+<text x="542" y="386" font-size="20" fill="#B45309" text-anchor="middle" font-weight="700">Can act or</text>
+<text x="542" y="412" font-size="20" fill="#B45309" text-anchor="middle" font-weight="700">send data</text>
+<text x="542" y="440" font-size="18" fill="#1B1F24" text-anchor="middle">email, delete</text>
+<text x="380" y="308" font-size="20" fill="#1B1F24" text-anchor="middle" font-weight="700">All</text>
+<text x="380" y="334" font-size="20" fill="#1B1F24" text-anchor="middle" font-weight="700">three</text>
+<text x="380" y="554" font-size="20" fill="#1B1F24" text-anchor="middle" font-weight="700">All three together? Then a person must approve.</text>
+<rect x="24" y="574" width="712" height="50" rx="12" fill="#FDECEA"/>
+<text x="380" y="606" font-size="20" fill="#D92D20" text-anchor="middle" font-weight="700">Nora had all three, and nobody was watching</text>
+</svg>

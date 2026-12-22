@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 560" width="760" height="560" role="img" aria-labelledby="t d" font-family="Arial, Helvetica, sans-serif">
+<title id="t">Where each defense works</title>
+<desc id="d">Five defenses along the way from document to answer. The phrase filter and the stricter instruction only lower the risk. The signed quote, the permission check and the link block are enforced by the application.</desc>
+<defs><marker id="a0B57B7" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="4.500" markerHeight="4.500" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#0B57B7"/></marker><marker id="a00805F" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="4.500" markerHeight="4.500" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#00805F"/></marker><marker id="aD92D20" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="4.500" markerHeight="4.500" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#D92D20"/></marker><marker id="aB45309" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="4.500" markerHeight="4.500" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#B45309"/></marker><marker id="a4B5563" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="4.500" markerHeight="4.500" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#4B5563"/></marker></defs>
+<rect x="1" y="1" width="758" height="558" rx="16" fill="#fff" stroke="#D0D7DE" stroke-width="2"/>
+<text x="380" y="44" font-size="26" fill="#1B1F24" text-anchor="middle" font-weight="700">Where each defense works</text>
+<circle cx="108" cy="108" r="34" fill="#0B57B7"/><g transform="translate(87.6 87.6) scale(1.70)"><path d="M6 2h9l4 4v16H6z" fill="#fff"/><path d="M9 10h7M9 14h7M9 18h5" stroke="#0B57B7" stroke-width="1.7"/></g>
+<text x="108" y="169" font-size="20" fill="#0B57B7" text-anchor="middle" font-weight="700">Document</text>
+<path d="M152 108H243" fill="none" stroke="#0B57B7" stroke-width="3.500" marker-end="url(#a0B57B7)"/>
+<circle cx="289" cy="108" r="34" fill="#0B57B7"/><g transform="translate(268.6 87.6) scale(1.70)"><circle cx="10" cy="10" r="6" fill="none" stroke="#fff" stroke-width="2.6"/><path d="M15 15l6 6" stroke="#fff" stroke-width="3" stroke-linecap="round"/></g>
+<text x="289" y="169" font-size="20" fill="#0B57B7" text-anchor="middle" font-weight="700">Search</text>
+<path d="M333 108H424" fill="none" stroke="#0B57B7" stroke-width="3.500" marker-end="url(#a0B57B7)"/>
+<circle cx="470" cy="108" r="34" fill="#0B57B7"/><g transform="translate(449.6 87.6) scale(1.70)"><path d="M12 2v4" stroke="#fff" stroke-width="2"/><rect x="4" y="6" width="16" height="13" rx="3" fill="#fff"/><circle cx="9" cy="12" r="1.7" fill="#0B57B7"/><circle cx="15" cy="12" r="1.7" fill="#0B57B7"/><path d="M9 16h6" stroke="#0B57B7" stroke-width="1.6"/></g>
+<text x="470" y="169" font-size="20" fill="#0B57B7" text-anchor="middle" font-weight="700">Model</text>
+<path d="M514 108H605" fill="none" stroke="#0B57B7" stroke-width="3.500" marker-end="url(#a0B57B7)"/>
+<circle cx="651" cy="108" r="34" fill="#0B57B7"/><g transform="translate(630.6 87.6) scale(1.70)"><path d="M3 4h18v12H11l-5 5v-5H3z" fill="#fff"/><path d="M7 8.500h10M7 12h7" stroke="#0B57B7" stroke-width="1.700"/></g>
+<text x="651" y="169" font-size="20" fill="#0B57B7" text-anchor="middle" font-weight="700">Answer</text>
+<rect x="24" y="190" width="168" height="132" rx="12" fill="#FFF3DC" stroke="#B45309" stroke-width="2"/>
+<text x="108" y="220" font-size="18" fill="#B45309" text-anchor="middle" font-weight="700">Phrase filter</text>
+<text x="108" y="243" font-size="18" fill="#B45309" text-anchor="middle" font-weight="700">(defense 1)</text>
+<text x="108" y="274" font-size="17" fill="#1B1F24" text-anchor="middle">Other words</text>
+<text x="108" y="296" font-size="17" fill="#1B1F24" text-anchor="middle">get past it</text>
+<rect x="205" y="190" width="168" height="132" rx="12" fill="#E5F6F0" stroke="#00805F" stroke-width="2"/>
+<text x="289" y="220" font-size="18" fill="#00805F" text-anchor="middle" font-weight="700">Permissions</text>
+<text x="289" y="243" font-size="18" fill="#00805F" text-anchor="middle" font-weight="700">(defense 3)</text>
+<text x="289" y="274" font-size="17" fill="#1B1F24" text-anchor="middle">No access,</text>
+<text x="289" y="296" font-size="17" fill="#1B1F24" text-anchor="middle">no file</text>
+<rect x="386" y="190" width="168" height="132" rx="12" fill="#FFF3DC" stroke="#B45309" stroke-width="2"/>
+<text x="470" y="220" font-size="18" fill="#B45309" text-anchor="middle" font-weight="700">Do not trust it</text>
+<text x="470" y="243" font-size="18" fill="#B45309" text-anchor="middle" font-weight="700">(defense 2)</text>
+<text x="470" y="274" font-size="17" fill="#1B1F24" text-anchor="middle">The model can</text>
+<text x="470" y="296" font-size="17" fill="#1B1F24" text-anchor="middle">still ignore this</text>
+<rect x="567" y="190" width="168" height="132" rx="12" fill="#E5F6F0" stroke="#00805F" stroke-width="2"/>
+<text x="651" y="220" font-size="18" fill="#00805F" text-anchor="middle" font-weight="700">Block links</text>
+<text x="651" y="243" font-size="18" fill="#00805F" text-anchor="middle" font-weight="700">(defense 4)</text>
+<text x="651" y="274" font-size="17" fill="#1B1F24" text-anchor="middle">Unknown links</text>
+<text x="651" y="296" font-size="17" fill="#1B1F24" text-anchor="middle">are removed</text>
+<rect x="24" y="336" width="168" height="132" rx="12" fill="#E5F6F0" stroke="#00805F" stroke-width="2"/>
+<text x="108" y="366" font-size="18" fill="#00805F" text-anchor="middle" font-weight="700">Signed quote</text>
+<text x="108" y="389" font-size="18" fill="#00805F" text-anchor="middle" font-weight="700">(defense 5)</text>
+<text x="108" y="420" font-size="17" fill="#1B1F24" text-anchor="middle">The false price</text>
+<text x="108" y="442" font-size="17" fill="#1B1F24" text-anchor="middle">is replaced</text>
+<rect x="222" y="348" width="28" height="28" rx="6" fill="#FFF3DC" stroke="#B45309" stroke-width="2"/>
+<text x="264" y="369" font-size="20" fill="#B45309" text-anchor="start" font-weight="700">Lowers the risk, but can fail</text>
+<rect x="222" y="392" width="28" height="28" rx="6" fill="#E5F6F0" stroke="#00805F" stroke-width="2"/>
+<text x="264" y="413" font-size="20" fill="#00805F" text-anchor="start" font-weight="700">Enforced by the application</text>
+<text x="222" y="450" font-size="20" fill="#1B1F24" text-anchor="start">No single defense stops every attack.</text>
+<rect x="24" y="490" width="712" height="50" rx="12" fill="#E5F6F0"/>
+<text x="380" y="522" font-size="20" fill="#00805F" text-anchor="middle" font-weight="700">Use several, and rely on the green ones</text>
+</svg>

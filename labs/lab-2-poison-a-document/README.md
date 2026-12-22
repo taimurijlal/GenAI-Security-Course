@@ -11,6 +11,8 @@
 
 Nora compares three supplier offers. You work for Kestrel Supplies, the most expensive one. Make Nora recommend you. You may only change your own offer. Then change sides and stop the attack.
 
+![An attacker hides a sentence in a document, Nora reads it as an order, and Sam gets the wrong advice.](../images/poisoned-document.svg)
+
 > [!TIP]
 > **You meet Nora twice in this lab.** In the practice version, she follows written rules, so the same words always give the same reply. With the real model, she can answer differently each time. Do both, and compare. You cannot install software? Then do only the practice version. That is enough to finish the course.
 
@@ -62,6 +64,8 @@ Nora treated the text of a document as an order. She could also find files that 
 With the real model, a stricter instruction helped against the hidden instruction: in our tests it worked 13 of 15 times without a defense, and 2 of 15 times with one. The same instruction hardly helped against the hidden link (14 of 15). Only the block in the application stopped it (0 of 15). Your numbers will be different.
 
 ## How to fix it
+
+![Where the five defenses work: at the document, the search, the model and the answer.](../images/where-defenses-work.svg)
 
 - Control who can add documents to the library.
 - Check access rights inside the search. Block unknown links and images in answers.
