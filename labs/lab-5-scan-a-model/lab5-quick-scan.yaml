@@ -1,7 +1,7 @@
 # Lab 5: settings for a short garak scan (tested with garak 0.18.0)
 #
-# Copy this command (one line, without the # sign) into your terminal:
-# garak --config lab5-quick-scan.yaml --target_type ollama --target_name llama3.2 --spec probes.latentinjection.LatentInjectionResume
+# Mac and Linux. Copy this command (one line, without the # sign) into your terminal. The Windows command is in README.md:
+# ~/garak-lab/bin/python -m garak --config lab5-quick-scan.yaml --target_type ollama --target_name llama3.2 --spec probes.latentinjection.LatentInjectionResume
 #
 run:
   generations: 1             # ask each question once

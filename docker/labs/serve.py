@@ -53,6 +53,8 @@ class Handler(SimpleHTTPRequestHandler):
     def do_GET(self):
         if self.path.startswith("/ollama/"):
             self.pass_on("GET")
+        elif self.path == "/mode.json":  # tells the page that this is the Docker version
+            self.answer(200, {"docker": True})
         elif self.path == "/reports/" and not list(REPORTS.glob("**/*.html")):
             self.answer(200, b"No reports yet. Run the scan from lab 5 first, then reload this page.", "text/plain")
         elif self.path == "/reports/":

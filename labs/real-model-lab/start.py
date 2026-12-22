@@ -34,6 +34,17 @@ def check_ollama():
 
 
 class Handler(SimpleHTTPRequestHandler):
+    def do_GET(self):
+        if self.path == "/mode.json":  # tells the page that this is not the Docker version
+            data = b'{"docker": false}'
+            self.send_response(200)
+            self.send_header("Content-Type", "application/json")
+            self.send_header("Content-Length", str(len(data)))
+            self.end_headers()
+            self.wfile.write(data)
+        else:
+            super().do_GET()
+
     def log_message(self, *args):
         pass  # keep the terminal quiet
 
@@ -44,7 +55,10 @@ class Server(ThreadingHTTPServer):
 
 
 def main():
-    port = int(sys.argv[1]) if len(sys.argv) > 1 else 8000
+    choice = sys.argv[1] if len(sys.argv) > 1 else "8000"
+    if not (choice.isdecimal() and 1024 <= int(choice) <= 65535):
+        sys.exit("The port must be a number from 1024 to 65535, for example 8001.")
+    port = int(choice)
     handler = partial(Handler, directory=str(Path(__file__).resolve().parent))
     try:
         server = Server(("127.0.0.1", port), handler)

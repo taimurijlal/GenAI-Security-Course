@@ -31,14 +31,27 @@ You need this only once. Labs 2, 3 and 5 use the same model.
 
 1. Install [Ollama](https://ollama.com) and open it once.
 2. Install [Python 3](https://www.python.org) if you do not have it. On Windows, tick "Add python.exe to PATH" during the installation.
-3. Open a terminal in the main folder of the repo. Get the model (2 GB), then start the lab:
+3. Open a terminal in the main folder of the repo. This is the folder that contains `README.md` and `labs`.
+   - **Windows:** open the folder in File Explorer, click the address bar, type `powershell` and press Enter.
+   - **Mac:** open the Terminal app, type `cd` and a space, drag the folder into the window and press Enter.
+   - **Linux:** right-click inside the folder and choose **Open in Terminal**.
+4. Get the model (2 GB), then start the lab.
+
+Mac and Linux:
 
 ```
 ollama pull llama3.2
 python3 labs/real-model-lab/start.py
 ```
 
-On Windows, write `python` instead of `python3`. Your browser opens, and the page should say "Connected". Leave the terminal open. To stop at the end, press Ctrl+C.
+Windows:
+
+```
+ollama pull llama3.2
+python labs/real-model-lab/start.py
+```
+
+Your browser opens, and the page should say "Connected". Leave the terminal open. To stop at the end, press Ctrl+C.
 
 The model runs on your computer, and your messages stay there. We suggest a computer with at least 8 GB of memory.
 
