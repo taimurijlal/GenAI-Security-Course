@@ -38,7 +38,7 @@ Now answer the questions in the worksheet.
 
 This setup is free and runs on your own computer. **garak** is an open-source scanner. **Ollama** runs small AI models locally. You need about 5 GB of free space.
 
-**Did you do the Real Model Lab?** Then you already have Ollama and the model. Start with step 2.
+**Did you use the real model in labs 1 to 3?** Then you already have Ollama and the model. Start with step 2.
 
 **1. Install Ollama** from https://ollama.com and open it once. On a Mac, it asks for your password so that it can add the **ollama** command. Then get a small model (2 GB):
 

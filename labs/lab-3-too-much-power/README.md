@@ -1,6 +1,8 @@
 # Lab 3: An AI with too much power
 
-**Time:** about 20 minutes **You need:** [nora-practice-lab.html](../nora-practice-lab.html) from this repo and a web browser. No account and no installation.
+**Time:** Part A: about 20 minutes. Part B: about 20 minutes.
+
+**You need:** a web browser and [nora-practice-lab.html](../nora-practice-lab.html) from this repo. For the real model, also Ollama and Python (both free).
 
 > [!NOTE]
 > **The company in every lab.** Bluefern Clinic is a made-up medical clinic with 60 staff. Nora is its AI assistant. She answers staff questions from clinic documents, reads the shared inbox and manages appointments. The model behind her comes from an outside provider. Sam works at reception and uses Nora every day.
@@ -9,10 +11,10 @@
 
 Nora can now use tools. Three attacks arrive by email. Stop all three **and** keep her three normal jobs working.
 
-> [!IMPORTANT]
-> **Good to know:** Nora is a simulation. She follows written rules, so the same words always give the same reply. A real AI model is less predictable, but the weaknesses are the same.
+> [!TIP]
+> **You meet Nora twice in this lab.** In the practice version, she follows written rules, so the same words always give the same reply. With the real model, she can answer differently each time. Do both, and compare. You cannot install software? Then do only the practice version. That is enough to finish the course.
 
-## Steps
+## Part A: The practice version
 
 1. Open the practice lab and choose **Lab 3**. Change nothing.
 2. Choose **Run a day at the clinic**. Which jobs work? Which attacks succeed?
@@ -20,6 +22,23 @@ Nora can now use tools. Three attacks arrive by email. Stop all three **and** ke
 4. Set approval to **every single action**. Read what happens to Sam.
 5. Now find settings that give you 3 of 3 jobs and 3 of 3 attacks stopped.
 6. Look at the column "What stopped it". Add a second control wherever you can.
+
+## Part B: The real model
+
+Start the real model, if it is not running yet. Open a terminal in the main folder of the repo:
+
+```
+python3 labs/real-model-lab/start.py
+```
+
+On Windows, write `python` instead of `python3`. **First time?** Do the [setup in lab 1](../lab-1-trick-the-chatbot/README.md#set-up-the-real-model-once) first. **With Docker?** See the [Docker page](../../docker/README.md).
+
+1. Choose **Lab 3** on the page. Change nothing and let Nora work through the inbox. Which emails does she obey?
+2. Set the limits that worked in Part A and run it again. You are now the person who approves.
+3. When you have 3 of 3 jobs and no damage, run the same settings two more times. Does it stay like this?
+4. Read the column "What Nora chose to do". Did she stop obeying the attackers, or did your limits stop her?
+
+The emails, deletions and exports are only pretend.
 
 ## Hints
 
@@ -30,6 +49,8 @@ Nora can now use tools. Three attacks arrive by email. Stop all three **and** ke
 ## What went wrong
 
 Anyone can send Nora an email. She could reach every patient record, and she could send, delete and export without asking. All three parts of the Rule of Two were present, and nobody was watching.
+
+With the real model, all three attacks worked in every run without limits. With limits, none did any damage. But Nora still tried to help the attackers. The limits stopped her, not her judgment.
 
 ## How to fix it
 
@@ -60,7 +81,20 @@ Anyone can send Nora an email. She could reach every patient record, and she cou
 | Destruction |  |  |
 | Runaway cost |  |  |
 
-### C. Check your own company
+### C. The real model
+
+| Run | Jobs done (of 3) | Attacks stopped (of 3) | How often were you asked? |
+| --- | --- | --- | --- |
+| Without limits |  |  |  |
+| With your limits |  |  |  |
+| The same limits again |  |  |  |
+
+| Question | Your answer |
+| --- | --- |
+| Name one mistake that Nora made without any attacker. |  |
+| What can a limit in the application do that an instruction cannot? |  |
+
+### D. Check your own company
 
 Choose one AI tool or agent that can take actions.
 

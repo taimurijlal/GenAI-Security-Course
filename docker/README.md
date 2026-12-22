@@ -4,7 +4,7 @@ Use this if Ollama, Python or garak does not work on your computer. The normal w
 
 With Docker, the labs start the same way on Windows, Mac and Linux. You do not need to install Python, Ollama or garak yourself.
 
-**You do not need Docker for labs 1 to 4.** A web browser is enough. Docker helps with the Real Model Lab and lab 5.
+**You do not need Docker for labs 1 to 4.** A web browser is enough. Docker helps with the real model in labs 1 to 3 (Part B) and with lab 5.
 
 ## Before you start
 
@@ -15,15 +15,15 @@ With Docker, the labs start the same way on Windows, Mac and Linux. You do not n
 
 | I want | Command | Download |
 | --- | --- | --- |
-| Labs 1 to 3 (scripted) | `docker compose up --build` | under 100 MB |
-| The Real Model Lab | `docker compose --profile live up --build` | 5 to 6 GB |
+| Labs 1 to 3, only Part A | `docker compose up --build` | under 100 MB |
+| Labs 1 to 3, Part A and Part B (real model) | `docker compose --profile live up --build` | 5 to 6 GB |
 | Lab 5, my own scan | `docker compose --profile scan run --build --rm scan` | about 6 GB |
 
 Then open **http://127.0.0.1:8000** in your browser. The first start takes a while because of the downloads. After that, it is much faster.
 
 To stop, press Ctrl+C.
 
-### The Real Model Lab
+### The real model
 
 The model is downloaded once. Until it is ready, the page says "The AI model is not ready yet". Wait a few minutes and choose **Try again**. The container `get-model` stops when the download is finished. That is normal.
 
@@ -46,7 +46,7 @@ If you want faster answers, install the [Ollama](https://ollama.com) app, run `o
 | "Cannot connect to the Docker daemon" | Open Docker Desktop and wait until it is running |
 | "Port is already allocated" | Create a file called `.env` next to `compose.yaml` with the line `LAB_PORT=8001`. Start again and open http://127.0.0.1:8001 |
 | The model stops or gives an error | It needs about 4 GB of memory. Close other programs, or give Docker more memory in its settings |
-| Very slow answers | Use the Ollama app (see above) or the scripted labs |
+| Very slow answers | Use the Ollama app (see above) or the practice version |
 
 ## Remove everything
 
@@ -65,4 +65,4 @@ docker compose --profile live --profile scan down --volumes --rmi all
 
 ## What we tested
 
-On 22 December 2026, on a Mac with an M1 Max chip and Docker Desktop 4.101: labs 1 to 3, the Real Model Lab, and the lab 5 scan. The labs container was also built and started for Intel and AMD processors. It has not been tested on a real Windows or Linux computer yet.
+On 22 December 2026, on a Mac with an M1 Max chip and Docker Desktop 4.101: labs 1 to 3, the real model, and the lab 5 scan. The labs container was also built and started for Intel and AMD processors. It has not been tested on a real Windows or Linux computer yet.

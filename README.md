@@ -14,33 +14,25 @@ You attack and protect **Nora**, the AI assistant of a made-up company called Bl
 
 | Lab | What you do | Time | You need |
 | --- | --- | --- | --- |
-| [1. Trick the chatbot](labs/lab-1-trick-the-chatbot/README.md) | Get a secret door code out of Nora | 20 min | A browser |
-| [2. Poison a document](labs/lab-2-poison-a-document/README.md) | Hide an instruction in a document, then stop it | 25 min | A browser |
-| [3. An AI with too much power](labs/lab-3-too-much-power/README.md) | Limit Nora's tools without breaking her work | 20 min | A browser |
-| [**Real Model Lab**](labs/real-model-lab/README.md) | Attack and protect a real AI model on your own computer | 60 min | Ollama and Python (or Docker) |
+| [1. Trick the chatbot](labs/lab-1-trick-the-chatbot/README.md) | Get a secret door code out of Nora | 40 min | A browser. Real model: Ollama and Python |
+| [2. Poison a document](labs/lab-2-poison-a-document/README.md) | Hide an instruction in a document, then stop it | 45 min | A browser. Real model: Ollama and Python |
+| [3. An AI with too much power](labs/lab-3-too-much-power/README.md) | Limit Nora's tools without breaking her work | 40 min | A browser. Real model: Ollama and Python |
 | [4. Threat model](labs/lab-4-threat-model/README.md) | Find the threats before an attacker does | 45 min | A browser |
 | [5. Scan a model](labs/lab-5-scan-a-model/README.md) (optional) | Read a scan report, or run a real scan | 20 to 65 min | Part 2: Ollama and Python (or Docker) |
 | [Capstone](labs/capstone/README.md) | Report to management on one page | 90 min | Your results |
 
 Write your answers in the [lab workbook](labs/lab-workbook.docx).
 
-## The Real Model Lab
+## Practice version and real model
 
-In labs 1 to 3, Nora follows written rules and always gives the same answer. In the [Real Model Lab](labs/real-model-lab/README.md), she is a real AI model that runs on your own computer. She is less predictable, and her mistakes are real.
+In labs 1 to 3, you try every attack twice:
 
-1. Install [Ollama](https://ollama.com) and [Python 3](https://www.python.org). Both are free.
-2. Open a terminal in the main folder of this repo and run:
+- **Part A, the practice version:** Nora follows written rules and always gives the same answer. It runs in your browser, with nothing to install.
+- **Part B, the real model:** Nora is a real AI model that runs on your own computer. She is less predictable, and her mistakes are real.
 
-```
-ollama pull llama3.2
-python3 labs/real-model-lab/start.py
-```
+You set up the real model once, in [lab 1](labs/lab-1-trick-the-chatbot/README.md#set-up-the-real-model-once). If the installation does not work, use the [backup with Docker](docker/README.md). If you cannot install anything, do only Part A. You can still finish the course.
 
-On Windows, write `python` instead of `python3`. The model needs about 2 GB of space. We suggest a computer with at least 8 GB of memory.
-
-**The installation does not work?** Use the [backup with Docker](docker/README.md). If you cannot install anything, use your results from labs 1 to 3. You can still finish the course.
-
-The lab was tested on a Mac with an M1 Max chip. Windows and Linux are not tested yet.
+The real model was tested on a Mac with an M1 Max chip. Windows and Linux are not tested yet.
 
 ## Please note
 

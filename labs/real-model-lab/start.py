@@ -1,4 +1,4 @@
-"""Start the Real Model Lab.
+"""Start the real model for part B of labs 1 to 3.
 
 Run this in the main folder of the repo (on Windows, write python instead of python3):
 
