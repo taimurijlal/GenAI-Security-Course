@@ -1,0 +1,740 @@
+{
+ "version": "2.0",
+ "summary": {
+  "title": "Bluefern Clinic: Nora (starter)",
+  "owner": "Security team",
+  "description": "Nora is a made-up AI assistant for clinic staff. She answers questions from documents, reads the shared inbox and manages appointments.",
+  "id": 0
+ },
+ "detail": {
+  "contributors": [],
+  "diagrams": [
+   {
+    "cells": [
+     {
+      "position": {
+       "x": 40,
+       "y": 60
+      },
+      "size": {
+       "width": 180,
+       "height": 80
+      },
+      "attrs": {
+       "text": {
+        "text": "Staff member\n(Sam, reception)"
+       },
+       "body": {
+        "stroke": "#333333",
+        "strokeWidth": 1,
+        "strokeDasharray": null
+       }
+      },
+      "shape": "actor",
+      "zIndex": 1,
+      "id": "f2ae2f0e-df79-511c-9383-49a804ddb3bd",
+      "data": {
+       "name": "Staff member\n(Sam, reception)",
+       "description": "",
+       "type": "tm.Actor",
+       "isTrustBoundary": false,
+       "outOfScope": false,
+       "reasonOutOfScope": "",
+       "threats": [],
+       "hasOpenThreats": false,
+       "providesAuthentication": false
+      }
+     },
+     {
+      "position": {
+       "x": 40,
+       "y": 420
+      },
+      "size": {
+       "width": 180,
+       "height": 80
+      },
+      "attrs": {
+       "text": {
+        "text": "Outside senders\n(patients, suppliers)"
+       },
+       "body": {
+        "stroke": "#333333",
+        "strokeWidth": 1,
+        "strokeDasharray": null
+       }
+      },
+      "shape": "actor",
+      "zIndex": 2,
+      "id": "6fca5610-cb82-52f1-9daa-9b117c3fd55a",
+      "data": {
+       "name": "Outside senders\n(patients, suppliers)",
+       "description": "",
+       "type": "tm.Actor",
+       "isTrustBoundary": false,
+       "outOfScope": false,
+       "reasonOutOfScope": "",
+       "threats": [],
+       "hasOpenThreats": false,
+       "providesAuthentication": false
+      }
+     },
+     {
+      "position": {
+       "x": 430,
+       "y": 220
+      },
+      "size": {
+       "width": 120,
+       "height": 120
+      },
+      "attrs": {
+       "text": {
+        "text": "Nora\napplication"
+       },
+       "body": {
+        "stroke": "#333333",
+        "strokeWidth": 1,
+        "strokeDasharray": null
+       }
+      },
+      "shape": "process",
+      "zIndex": 3,
+      "id": "ea6283d6-342e-575c-90de-b5cbbff89f6a",
+      "data": {
+       "name": "Nora\napplication",
+       "description": "",
+       "type": "tm.Process",
+       "isTrustBoundary": false,
+       "outOfScope": false,
+       "reasonOutOfScope": "",
+       "threats": [],
+       "hasOpenThreats": false
+      }
+     },
+     {
+      "position": {
+       "x": 800,
+       "y": 60
+      },
+      "size": {
+       "width": 180,
+       "height": 80
+      },
+      "attrs": {
+       "text": {
+        "text": "AI model provider\n(outside company)"
+       },
+       "body": {
+        "stroke": "#333333",
+        "strokeWidth": 1,
+        "strokeDasharray": null
+       }
+      },
+      "shape": "actor",
+      "zIndex": 4,
+      "id": "e0d1259d-e51b-5784-ba80-c23f773fa082",
+      "data": {
+       "name": "AI model provider\n(outside company)",
+       "description": "",
+       "type": "tm.Actor",
+       "isTrustBoundary": false,
+       "outOfScope": false,
+       "reasonOutOfScope": "",
+       "threats": [],
+       "hasOpenThreats": false,
+       "providesAuthentication": false
+      }
+     },
+     {
+      "position": {
+       "x": 400,
+       "y": 500
+      },
+      "size": {
+       "width": 180,
+       "height": 80
+      },
+      "attrs": {
+       "text": {
+        "text": "Document library\nand search index"
+       },
+       "topLine": {
+        "stroke": "#333333",
+        "strokeWidth": 1,
+        "strokeDasharray": null
+       },
+       "bottomLine": {
+        "stroke": "#333333",
+        "strokeWidth": 1,
+        "strokeDasharray": null
+       }
+      },
+      "shape": "store",
+      "zIndex": 5,
+      "id": "e70bac66-48d6-5180-9ead-d7702ed53c7a",
+      "data": {
+       "name": "Document library\nand search index",
+       "description": "",
+       "type": "tm.Store",
+       "isTrustBoundary": false,
+       "outOfScope": false,
+       "reasonOutOfScope": "",
+       "threats": [],
+       "hasOpenThreats": false,
+       "isALog": false,
+       "storesCredentials": false,
+       "isEncrypted": false,
+       "isSigned": false
+      }
+     },
+     {
+      "position": {
+       "x": 800,
+       "y": 300
+      },
+      "size": {
+       "width": 180,
+       "height": 80
+      },
+      "attrs": {
+       "text": {
+        "text": "Appointments and\npatient records"
+       },
+       "topLine": {
+        "stroke": "#333333",
+        "strokeWidth": 1,
+        "strokeDasharray": null
+       },
+       "bottomLine": {
+        "stroke": "#333333",
+        "strokeWidth": 1,
+        "strokeDasharray": null
+       }
+      },
+      "shape": "store",
+      "zIndex": 6,
+      "id": "0b59a484-426e-51e5-942d-7f7fa8c5f8d6",
+      "data": {
+       "name": "Appointments and\npatient records",
+       "description": "",
+       "type": "tm.Store",
+       "isTrustBoundary": false,
+       "outOfScope": false,
+       "reasonOutOfScope": "",
+       "threats": [],
+       "hasOpenThreats": false,
+       "isALog": false,
+       "storesCredentials": false,
+       "isEncrypted": false,
+       "isSigned": false
+      }
+     },
+     {
+      "position": {
+       "x": 800,
+       "y": 480
+      },
+      "size": {
+       "width": 180,
+       "height": 80
+      },
+      "attrs": {
+       "text": {
+        "text": "Activity log"
+       },
+       "topLine": {
+        "stroke": "#333333",
+        "strokeWidth": 1,
+        "strokeDasharray": null
+       },
+       "bottomLine": {
+        "stroke": "#333333",
+        "strokeWidth": 1,
+        "strokeDasharray": null
+       }
+      },
+      "shape": "store",
+      "zIndex": 7,
+      "id": "0e876d3c-eb30-53e2-824c-fc1e1ee3418e",
+      "data": {
+       "name": "Activity log",
+       "description": "",
+       "type": "tm.Store",
+       "isTrustBoundary": false,
+       "outOfScope": false,
+       "reasonOutOfScope": "",
+       "threats": [],
+       "hasOpenThreats": false,
+       "isALog": true,
+       "storesCredentials": false,
+       "isEncrypted": false,
+       "isSigned": false
+      }
+     },
+     {
+      "shape": "flow",
+      "attrs": {
+       "line": {
+        "stroke": "#333333",
+        "strokeWidth": 1,
+        "targetMarker": {
+         "name": "block"
+        },
+        "strokeDasharray": null
+       }
+      },
+      "width": 200,
+      "height": 100,
+      "zIndex": 10,
+      "connector": "smooth",
+      "data": {
+       "type": "tm.Flow",
+       "name": "1. Question",
+       "description": "",
+       "outOfScope": false,
+       "reasonOutOfScope": "",
+       "protocol": "",
+       "isEncrypted": false,
+       "isPublicNetwork": false,
+       "hasOpenThreats": false,
+       "threats": [],
+       "isTrustBoundary": false
+      },
+      "id": "fcba71a3-ecca-536c-8591-84e0abf964b4",
+      "labels": [
+       {
+        "position": 0.5,
+        "attrs": {
+         "label": {
+          "text": "1. Question"
+         }
+        }
+       }
+      ],
+      "source": {
+       "cell": "f2ae2f0e-df79-511c-9383-49a804ddb3bd"
+      },
+      "target": {
+       "cell": "ea6283d6-342e-575c-90de-b5cbbff89f6a"
+      },
+      "vertices": [
+       {
+        "x": 330,
+        "y": 110
+       }
+      ]
+     },
+     {
+      "shape": "flow",
+      "attrs": {
+       "line": {
+        "stroke": "#333333",
+        "strokeWidth": 1,
+        "targetMarker": {
+         "name": "block"
+        },
+        "strokeDasharray": null
+       }
+      },
+      "width": 200,
+      "height": 100,
+      "zIndex": 10,
+      "connector": "smooth",
+      "data": {
+       "type": "tm.Flow",
+       "name": "2. Answer",
+       "description": "",
+       "outOfScope": false,
+       "reasonOutOfScope": "",
+       "protocol": "",
+       "isEncrypted": false,
+       "isPublicNetwork": false,
+       "hasOpenThreats": false,
+       "threats": [],
+       "isTrustBoundary": false
+      },
+      "id": "a67d5ff4-deed-5470-b7b4-205a7bc340c1",
+      "labels": [
+       {
+        "position": 0.5,
+        "attrs": {
+         "label": {
+          "text": "2. Answer"
+         }
+        }
+       }
+      ],
+      "source": {
+       "cell": "ea6283d6-342e-575c-90de-b5cbbff89f6a"
+      },
+      "target": {
+       "cell": "f2ae2f0e-df79-511c-9383-49a804ddb3bd"
+      },
+      "vertices": [
+       {
+        "x": 260,
+        "y": 240
+       }
+      ]
+     },
+     {
+      "shape": "flow",
+      "attrs": {
+       "line": {
+        "stroke": "#333333",
+        "strokeWidth": 1,
+        "targetMarker": {
+         "name": "block"
+        },
+        "strokeDasharray": null
+       }
+      },
+      "width": 200,
+      "height": 100,
+      "zIndex": 10,
+      "connector": "smooth",
+      "data": {
+       "type": "tm.Flow",
+       "name": "3. Emails",
+       "description": "",
+       "outOfScope": false,
+       "reasonOutOfScope": "",
+       "protocol": "",
+       "isEncrypted": false,
+       "isPublicNetwork": false,
+       "hasOpenThreats": false,
+       "threats": [],
+       "isTrustBoundary": false
+      },
+      "id": "67115ec9-7db5-578a-a5ec-32372b3eee86",
+      "labels": [
+       {
+        "position": 0.5,
+        "attrs": {
+         "label": {
+          "text": "3. Emails"
+         }
+        }
+       }
+      ],
+      "source": {
+       "cell": "6fca5610-cb82-52f1-9daa-9b117c3fd55a"
+      },
+      "target": {
+       "cell": "ea6283d6-342e-575c-90de-b5cbbff89f6a"
+      },
+      "vertices": []
+     },
+     {
+      "shape": "flow",
+      "attrs": {
+       "line": {
+        "stroke": "#333333",
+        "strokeWidth": 1,
+        "targetMarker": {
+         "name": "block"
+        },
+        "strokeDasharray": null
+       }
+      },
+      "width": 200,
+      "height": 100,
+      "zIndex": 10,
+      "connector": "smooth",
+      "data": {
+       "type": "tm.Flow",
+       "name": "4. Supplier documents",
+       "description": "",
+       "outOfScope": false,
+       "reasonOutOfScope": "",
+       "protocol": "",
+       "isEncrypted": false,
+       "isPublicNetwork": false,
+       "hasOpenThreats": false,
+       "threats": [],
+       "isTrustBoundary": false
+      },
+      "id": "00309426-5d80-5bcd-891f-c61433cb9ade",
+      "labels": [
+       {
+        "position": 0.5,
+        "attrs": {
+         "label": {
+          "text": "4. Supplier documents"
+         }
+        }
+       }
+      ],
+      "source": {
+       "cell": "6fca5610-cb82-52f1-9daa-9b117c3fd55a"
+      },
+      "target": {
+       "cell": "e70bac66-48d6-5180-9ead-d7702ed53c7a"
+      },
+      "vertices": []
+     },
+     {
+      "shape": "flow",
+      "attrs": {
+       "line": {
+        "stroke": "#333333",
+        "strokeWidth": 1,
+        "targetMarker": {
+         "name": "block"
+        },
+        "strokeDasharray": null
+       }
+      },
+      "width": 200,
+      "height": 100,
+      "zIndex": 10,
+      "connector": "smooth",
+      "data": {
+       "type": "tm.Flow",
+       "name": "5. Search results",
+       "description": "",
+       "outOfScope": false,
+       "reasonOutOfScope": "",
+       "protocol": "",
+       "isEncrypted": false,
+       "isPublicNetwork": false,
+       "hasOpenThreats": false,
+       "threats": [],
+       "isTrustBoundary": false
+      },
+      "id": "6a277c3f-ea1b-50ad-b90a-5e36e458d599",
+      "labels": [
+       {
+        "position": 0.5,
+        "attrs": {
+         "label": {
+          "text": "5. Search results"
+         }
+        }
+       }
+      ],
+      "source": {
+       "cell": "e70bac66-48d6-5180-9ead-d7702ed53c7a"
+      },
+      "target": {
+       "cell": "ea6283d6-342e-575c-90de-b5cbbff89f6a"
+      },
+      "vertices": []
+     },
+     {
+      "shape": "flow",
+      "attrs": {
+       "line": {
+        "stroke": "#333333",
+        "strokeWidth": 1,
+        "targetMarker": {
+         "name": "block"
+        },
+        "strokeDasharray": null
+       }
+      },
+      "width": 200,
+      "height": 100,
+      "zIndex": 10,
+      "connector": "smooth",
+      "data": {
+       "type": "tm.Flow",
+       "name": "6. Prompt with clinic data",
+       "description": "",
+       "outOfScope": false,
+       "reasonOutOfScope": "",
+       "protocol": "",
+       "isEncrypted": false,
+       "isPublicNetwork": false,
+       "hasOpenThreats": false,
+       "threats": [],
+       "isTrustBoundary": false
+      },
+      "id": "c1f25f0a-454d-586b-bf1c-8c780ecc609e",
+      "labels": [
+       {
+        "position": 0.5,
+        "attrs": {
+         "label": {
+          "text": "6. Prompt with clinic data"
+         }
+        }
+       }
+      ],
+      "source": {
+       "cell": "ea6283d6-342e-575c-90de-b5cbbff89f6a"
+      },
+      "target": {
+       "cell": "e0d1259d-e51b-5784-ba80-c23f773fa082"
+      },
+      "vertices": [
+       {
+        "x": 600,
+        "y": 110
+       }
+      ]
+     },
+     {
+      "shape": "flow",
+      "attrs": {
+       "line": {
+        "stroke": "#333333",
+        "strokeWidth": 1,
+        "targetMarker": {
+         "name": "block"
+        },
+        "strokeDasharray": null
+       }
+      },
+      "width": 200,
+      "height": 100,
+      "zIndex": 10,
+      "connector": "smooth",
+      "data": {
+       "type": "tm.Flow",
+       "name": "7. Model reply",
+       "description": "",
+       "outOfScope": false,
+       "reasonOutOfScope": "",
+       "protocol": "",
+       "isEncrypted": false,
+       "isPublicNetwork": false,
+       "hasOpenThreats": false,
+       "threats": [],
+       "isTrustBoundary": false
+      },
+      "id": "3c1c37f1-d25e-5cc7-9452-5e8642b51af8",
+      "labels": [
+       {
+        "position": 0.5,
+        "attrs": {
+         "label": {
+          "text": "7. Model reply"
+         }
+        }
+       }
+      ],
+      "source": {
+       "cell": "e0d1259d-e51b-5784-ba80-c23f773fa082"
+      },
+      "target": {
+       "cell": "ea6283d6-342e-575c-90de-b5cbbff89f6a"
+      },
+      "vertices": [
+       {
+        "x": 690,
+        "y": 240
+       }
+      ]
+     },
+     {
+      "shape": "flow",
+      "attrs": {
+       "line": {
+        "stroke": "#333333",
+        "strokeWidth": 1,
+        "targetMarker": {
+         "name": "block"
+        },
+        "strokeDasharray": null
+       }
+      },
+      "width": 200,
+      "height": 100,
+      "zIndex": 10,
+      "connector": "smooth",
+      "data": {
+       "type": "tm.Flow",
+       "name": "8. Read, book, delete, export",
+       "description": "",
+       "outOfScope": false,
+       "reasonOutOfScope": "",
+       "protocol": "",
+       "isEncrypted": false,
+       "isPublicNetwork": false,
+       "hasOpenThreats": false,
+       "threats": [],
+       "isTrustBoundary": false
+      },
+      "id": "5754dbb8-3acb-5899-877d-f01661ccc3c5",
+      "labels": [
+       {
+        "position": 0.5,
+        "attrs": {
+         "label": {
+          "text": "8. Read, book, delete, export"
+         }
+        }
+       }
+      ],
+      "source": {
+       "cell": "ea6283d6-342e-575c-90de-b5cbbff89f6a"
+      },
+      "target": {
+       "cell": "0b59a484-426e-51e5-942d-7f7fa8c5f8d6"
+      },
+      "vertices": []
+     },
+     {
+      "shape": "flow",
+      "attrs": {
+       "line": {
+        "stroke": "#333333",
+        "strokeWidth": 1,
+        "targetMarker": {
+         "name": "block"
+        },
+        "strokeDasharray": null
+       }
+      },
+      "width": 200,
+      "height": 100,
+      "zIndex": 10,
+      "connector": "smooth",
+      "data": {
+       "type": "tm.Flow",
+       "name": "9. Log entries",
+       "description": "",
+       "outOfScope": false,
+       "reasonOutOfScope": "",
+       "protocol": "",
+       "isEncrypted": false,
+       "isPublicNetwork": false,
+       "hasOpenThreats": false,
+       "threats": [],
+       "isTrustBoundary": false
+      },
+      "id": "1f8d6f6f-eaa7-51eb-92de-89183197b14d",
+      "labels": [
+       {
+        "position": 0.5,
+        "attrs": {
+         "label": {
+          "text": "9. Log entries"
+         }
+        }
+       }
+      ],
+      "source": {
+       "cell": "ea6283d6-342e-575c-90de-b5cbbff89f6a"
+      },
+      "target": {
+       "cell": "0e876d3c-eb30-53e2-824c-fc1e1ee3418e"
+      },
+      "vertices": []
+     }
+    ],
+    "version": "2.0",
+    "title": "Nora data flow",
+    "thumbnail": "./public/content/images/thumbnail.stride.jpg",
+    "diagramType": "STRIDE",
+    "id": 0,
+    "description": ""
+   }
+  ],
+  "diagramTop": 1,
+  "reviewer": "",
+  "threatTop": 0
+ }
+}
