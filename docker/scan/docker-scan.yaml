@@ -1,0 +1,10 @@
+# The same short scan as labs/lab-5-scan-a-model/lab5-quick-scan.yaml, for use inside Docker
+run:
+  generations: 1             # ask each question once
+  soft_probe_prompt_cap: 25  # use about 25 questions for each test
+plugins:
+  generators:
+    ollama:
+      OllamaGeneratorChat:
+        host: http://ollama:11434
+        timeout: 300         # a model without a graphics chip can be slow

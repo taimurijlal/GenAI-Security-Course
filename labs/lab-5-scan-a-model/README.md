@@ -38,6 +38,12 @@ Now answer the questions in the worksheet.
 
 This setup is free and runs on your own computer. **garak** is an open-source scanner. **Ollama** runs small AI models locally. You need about 5 GB of free space.
 
+**Do you have Docker?** Then you can skip steps 1 to 3. Run this in the main folder of the repo. [More about Docker](../../docker/README.md)
+
+```
+docker compose --profile scan run --build --rm scan
+```
+
 **1. Install Ollama** from https://ollama.com and open it once. On a Mac, it asks for your password so that it can add the **ollama** command. Then get a small model (2 GB):
 
 ```

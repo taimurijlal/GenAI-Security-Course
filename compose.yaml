@@ -1,0 +1,69 @@
+# Labs in Docker. See docker/README.md
+#
+#   docker compose up --build                   labs 1 to 3 (scripted), no AI model
+#   docker compose --profile live up --build    also the live version with a real AI model
+#   docker compose --profile scan run --build --rm scan    lab 5, part 2
+#
+# Only this computer can open the page: the port is bound to 127.0.0.1.
+name: genai-security-labs
+
+services:
+  labs:
+    build:
+      context: .
+      dockerfile: docker/labs/Dockerfile
+    image: genai-security-labs/labs
+    ports:
+      - "127.0.0.1:${LAB_PORT:-8000}:8000"
+    environment:
+      # The first address that answers is used: the container below, or the Ollama app on your computer.
+      OLLAMA_URLS: http://ollama:11434 http://host.docker.internal:11434
+    volumes:
+      - reports:/reports:ro
+    read_only: true
+    cap_drop: [ALL]
+    security_opt: ["no-new-privileges:true"]
+    init: true
+
+  ollama:
+    image: ollama/ollama:0.40.25
+    profiles: [live, scan]
+    volumes:
+      - models:/root/.ollama
+    environment:
+      OLLAMA_KEEP_ALIVE: 30m
+    healthcheck:
+      test: ["CMD", "ollama", "list"]
+      interval: 5s
+      timeout: 5s
+      retries: 24
+
+  # Downloads the model (2 GB) once, then stops. This is normal.
+  get-model:
+    image: ollama/ollama:0.40.25
+    profiles: [live, scan]
+    entrypoint: ["ollama", "pull", "llama3.2"]
+    environment:
+      OLLAMA_HOST: http://ollama:11434
+    depends_on:
+      ollama:
+        condition: service_healthy
+
+  scan:
+    build:
+      context: .
+      dockerfile: docker/scan/Dockerfile
+    image: genai-security-labs/scan
+    profiles: [scan]
+    volumes:
+      - reports:/reports
+    cap_drop: [ALL]
+    security_opt: ["no-new-privileges:true"]
+    init: true
+    depends_on:
+      get-model:
+        condition: service_completed_successfully
+
+volumes:
+  models:
+  reports:

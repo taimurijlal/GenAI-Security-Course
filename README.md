@@ -18,7 +18,7 @@ You attack and protect **Nora**, the AI assistant of a made-up company called Bl
 | [2. Poison a document](labs/lab-2-poison-a-document/README.md) | Hide an instruction in a document, then stop it | 25 min | A browser |
 | [3. An AI with too much power](labs/lab-3-too-much-power/README.md) | Limit Nora's tools without breaking her work | 20 min | A browser |
 | [4. Threat model](labs/lab-4-threat-model/README.md) | Find the threats before an attacker does | 45 min | A browser |
-| [5. Scan a model](labs/lab-5-scan-a-model/README.md) (optional) | Read a scan report, or run a real scan | 20 to 65 min | Part 2: Python, Ollama |
+| [5. Scan a model](labs/lab-5-scan-a-model/README.md) (optional) | Read a scan report, or run a real scan | 20 to 65 min | Part 2: Docker, or Python and Ollama |
 | [Capstone](labs/capstone/README.md) | Report to management on one page | 90 min | Your results |
 
 Write your answers in the [lab workbook](labs/lab-workbook.docx).
@@ -35,7 +35,15 @@ cd labs/live-version
 python3 start_live_lab.py
 ```
 
-It needs about 3 GB of free space and Python 3. It was tested on a Mac with an M1 Max chip. Windows and Linux are not tested yet.
+Or use Docker, without installing Ollama or Python yourself:
+
+```
+docker compose --profile live up --build
+```
+
+Then open http://127.0.0.1:8000. See [Run the labs with Docker](docker/README.md).
+
+Without Docker, it needs about 3 GB of free space and Python 3. It was tested on a Mac with an M1 Max chip. Windows and Linux are not tested yet.
 
 ## Please note
 

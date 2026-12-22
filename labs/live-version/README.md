@@ -7,6 +7,8 @@
 
 ## Start the live version
 
+**Do you have Docker?** Then follow [Run the labs with Docker](../../docker/README.md) and skip these three steps.
+
 **1.** Install Ollama from https://ollama.com, open it once, and get the model (2 GB). Skip this if you already did lab 5.
 
 ```
