@@ -12,7 +12,7 @@ The clinic manager asks: "Is Nora safe to use? What must we do?" The manager is 
 ## What to hand in
 
 1. Your threat model from lab 4 (the saved file or a picture).
-2. One attack from lab 1, 2 or 3: what you wrote, what Nora did, and what would stop it.
+2. One attack from the Real Model Lab: what you wrote, what Nora did, how often it worked, and what would stop it. (If you could not install the model, use an attack from lab 1, 2 or 3.)
 3. Your one-page report. Use the template at the end of this page.
 
 ## Tips
@@ -43,7 +43,7 @@ The clinic manager asks: "Is Nora safe to use? What must we do?" The manager is 
 | --- | --- |
 | 1. The short answer<br>Should the clinic keep using Nora? Under which conditions? (2 sentences) |  |
 | 2. What Nora does and what data she uses (2 or 3 sentences) |  |
-| 3. What we showed<br>One attack from lab 1, 2 or 3: what we did, what happened, why it matters |  |
+| 3. What we showed<br>One attack: what we did, how often it worked, why it matters |  |
 | 4. The three biggest risks<br>From your threat model, in business words |  |
 | 5. What we recommend<br>Three actions, each with an owner and a date |  |
 | 6. What risk remains<br>Even after these actions |  |

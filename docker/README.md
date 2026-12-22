@@ -1,8 +1,10 @@
-# Run the labs with Docker
+# Backup: run the labs with Docker
+
+Use this if Ollama, Python or garak does not work on your computer. The normal way is in the instructions of each lab.
 
 With Docker, the labs start the same way on Windows, Mac and Linux. You do not need to install Python, Ollama or garak yourself.
 
-**You do not need Docker for labs 1 to 4.** A web browser is enough. Docker is most useful for the live version and for lab 5.
+**You do not need Docker for labs 1 to 4.** A web browser is enough. Docker helps with the Real Model Lab and lab 5.
 
 ## Before you start
 
@@ -14,14 +16,14 @@ With Docker, the labs start the same way on Windows, Mac and Linux. You do not n
 | I want | Command | Download |
 | --- | --- | --- |
 | Labs 1 to 3 (scripted) | `docker compose up --build` | under 100 MB |
-| Labs 1 to 3 with a real AI model | `docker compose --profile live up --build` | 5 to 6 GB |
+| The Real Model Lab | `docker compose --profile live up --build` | 5 to 6 GB |
 | Lab 5, my own scan | `docker compose --profile scan run --build --rm scan` | about 6 GB |
 
 Then open **http://127.0.0.1:8000** in your browser. The first start takes a while because of the downloads. After that, it is much faster.
 
 To stop, press Ctrl+C.
 
-### The live version
+### The Real Model Lab
 
 The model is downloaded once. Until it is ready, the page says "The AI model is not ready yet". Wait a few minutes and choose **Try again**. The container `get-model` stops when the download is finished. That is normal.
 
@@ -63,4 +65,4 @@ docker compose --profile live --profile scan down --volumes --rmi all
 
 ## What we tested
 
-On 22 December 2026, on a Mac with an M1 Max chip and Docker Desktop 4.101: labs 1 to 3, the live version, and the lab 5 scan. The labs container was also built and started for Intel and AMD processors. It has not been tested on a real Windows or Linux computer yet.
+On 22 December 2026, on a Mac with an M1 Max chip and Docker Desktop 4.101: labs 1 to 3, the Real Model Lab, and the lab 5 scan. The labs container was also built and started for Intel and AMD processors. It has not been tested on a real Windows or Linux computer yet.

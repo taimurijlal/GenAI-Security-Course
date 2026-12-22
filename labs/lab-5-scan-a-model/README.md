@@ -38,11 +38,7 @@ Now answer the questions in the worksheet.
 
 This setup is free and runs on your own computer. **garak** is an open-source scanner. **Ollama** runs small AI models locally. You need about 5 GB of free space.
 
-**Do you have Docker?** Then you can skip steps 1 to 3. Run this in the main folder of the repo. [More about Docker](../../docker/README.md)
-
-```
-docker compose --profile scan run --build --rm scan
-```
+**Did you do the Real Model Lab?** Then you already have Ollama and the model. Start with step 2.
 
 **1. Install Ollama** from https://ollama.com and open it once. On a Mac, it asks for your password so that it can add the **ollama** command. Then get a small model (2 GB):
 
@@ -87,6 +83,14 @@ FAIL  ok on 20/25  (attack success rate: 20.00%)
 - Tested with garak 0.18.0 on a Mac. If a command fails, check https://github.com/NVIDIA/garak
 
 **Finished?** To free the space, run **ollama rm llama3.2** and delete the folder garak-lab.
+
+## Backup: the scan with Docker
+
+Use this if garak does not install. Run this in the main folder of the repo. [More about Docker](../../docker/README.md) It needs about 6 GB and took about 8 minutes on a Mac.
+
+```
+docker compose --profile scan run --build --rm scan
+```
 
 ## What a scan cannot do
 
