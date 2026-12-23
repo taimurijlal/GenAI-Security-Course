@@ -28,6 +28,7 @@ services:
   ollama:
     image: ollama/ollama:0.40.25
     profiles: [live, scan]
+    networks: [default, no-internet]
     volumes:
       - models:/root/.ollama
     environment:
@@ -55,6 +56,8 @@ services:
       dockerfile: docker/scan/Dockerfile
     image: genai-security-labs/scan
     profiles: [scan]
+    # The tests can reach the model, but not the internet.
+    networks: [no-internet]
     volumes:
       - reports:/reports
     cap_drop: [ALL]
@@ -63,6 +66,10 @@ services:
     depends_on:
       get-model:
         condition: service_completed_successfully
+
+networks:
+  no-internet:
+    internal: true
 
 volumes:
   models:

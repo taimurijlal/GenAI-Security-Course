@@ -1,8 +1,5 @@
 .DS_Store
 __pycache__/
-# Lab 5: scanner environment and reports
-garak-lab/
-garak_runs/
-*.report.jsonl
-*.report.html
-*.hitlog.jsonl
+# Lab 5: promptfoo and its results
+node_modules/
+labs/lab-5-scan-a-model/results/

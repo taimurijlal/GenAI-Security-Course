@@ -21,7 +21,7 @@ import mcp_client
 URLS = os.environ.get("OLLAMA_URLS", "http://ollama:11434").split()
 ALLOWED = {("GET", "/api/tags"), ("POST", "/api/chat")}
 MAX_BODY = 1_000_000
-REPORTS = Path("/reports/garak")
+REPORTS = Path("/reports/nora")
 
 
 def call(base, path, body=None, timeout=5):
@@ -61,12 +61,12 @@ class Handler(SimpleHTTPRequestHandler):
         elif self.path == "/mode.json":  # tells the page that this is the Docker version
             self.answer(200, {"docker": True})
         elif self.path == "/reports/" and not list(REPORTS.glob("**/*.html")):
-            self.answer(200, b"No reports yet. Run the scan from lab 5 first, then reload this page.", "text/plain")
+            self.answer(200, b"No reports yet. Run the tests from lab 5 first, then reload this page.", "text/plain")
         elif self.path == "/reports/":
             links = "".join(
                 f'<li><a href="/reports/{quote(str(f.relative_to(REPORTS)))}">{escape(f.name)}</a></li>'
                 for f in sorted(REPORTS.glob("**/*.html"), key=lambda f: f.stat().st_mtime, reverse=True))
-            self.answer(200, f"<!DOCTYPE html><title>Scan reports</title><h1>Scan reports, newest first</h1><ul>{links}</ul>".encode(), "text/html")
+            self.answer(200, f"<!DOCTYPE html><title>Lab 5 reports</title><h1>Lab 5: test reports</h1><ul>{links}</ul>".encode(), "text/html")
         else:
             super().do_GET()
 

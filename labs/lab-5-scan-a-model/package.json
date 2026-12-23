@@ -1,0 +1,12 @@
+{
+  "name": "bluefern-lab-5",
+  "description": "Lab 5, part 2: test Nora with promptfoo",
+  "private": true,
+  "scripts": {
+    "test": "node run-tests.mjs",
+    "quick": "node run-tests.mjs quick"
+  },
+  "dependencies": {
+    "promptfoo": "0.128.0"
+  }
+}

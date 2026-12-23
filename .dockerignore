@@ -3,3 +3,5 @@
 !docker
 **/.DS_Store
 **/__pycache__
+**/node_modules
+labs/lab-5-scan-a-model/results
