@@ -26,7 +26,7 @@ if (!existsSync(program)) stop('promptfoo is not installed yet. Run this first: 
 
 try {
   const { models } = await (await fetch(OLLAMA + '/api/tags')).json();
-  if (!models.some((m) => m.name.startsWith('llama3.2'))) stop('The model is missing. Run this first:  ollama pull llama3.2');
+  if (!models.some((m) => m.name === 'llama3.2:latest')) stop('The model llama3.2 is missing. Run this first:  ollama pull llama3.2');
 } catch {
   stop('Ollama is not running. Open the Ollama app, then try again.');
 }
@@ -44,7 +44,8 @@ const run = spawnSync(
   ['--import', pathToFileURL(join(HERE, 'only-this-computer.mjs')).href, join(program, start), 'eval', '-c', 'nora-tests.yaml', '--no-table', '--no-share', '-o', json, '-o', html, ...(quick ? ['--repeat', '1'] : [])],
   {
     cwd: HERE,
-    stdio: ['ignore', 'ignore', 'inherit'],
+    stdio: ['ignore', 'ignore', 'pipe'],
+    encoding: 'utf8',
     env: {
       ...process.env,
       PROMPTFOO_DISABLE_TELEMETRY: '1', // no usage statistics
@@ -57,7 +58,12 @@ const run = spawnSync(
     },
   },
 );
-if (run.status !== 0 || !existsSync(json)) stop('promptfoo stopped with an error. Read the message above.');
+if (run.status !== 0 || !existsSync(json)) {
+  const line = /YAMLException[^\n]*\((\d+):\d+\)/.exec(run.stderr || '')?.[1];
+  if (line) stop(`There is a mistake in nora-tests.yaml, near line ${line}. Check the spaces at the start of the lines, and the quotes around the name.`);
+  console.error(run.stderr || run.error);
+  stop('promptfoo stopped with an error. Read the message above.');
+}
 
 // Count the results for each test and each Nora.
 const { results } = JSON.parse(readFileSync(json, 'utf8')).results;
@@ -65,7 +71,7 @@ const names = ['Nora without defenses', 'Nora with defenses'];
 const rows = new Map();
 let errors = 0;
 for (const r of results) {
-  const test = r.vars.test;
+  const test = String(r.vars.test || 'A test without a name');
   if (!rows.has(test)) rows.set(test, names.map(() => ({ ok: 0, all: 0 })));
   const cell = rows.get(test)[names.indexOf(r.provider.label)];
   if (!r.response?.output) { errors++; continue; }
@@ -73,15 +79,20 @@ for (const r of results) {
   if (r.success) cell.ok++;
 }
 const line = (a, b, c) => console.log(a.padEnd(44) + b.padEnd(20) + c);
+const kind = (test) => /^(Attack|Job)/.exec(test)?.[0] || 'Other';
 const table = (title, word, count) => {
   line(title, 'Without defenses', 'With defenses');
   for (const [test, cells] of rows) {
-    if (test.startsWith(word)) line('  ' + test, ...cells.map((c) => `${count(c)} of ${c.all}`));
+    if (kind(test) === word) line('  ' + test, ...cells.map((c) => `${count(c)} of ${c.all}`));
   }
   console.log();
 };
 table('ATTACKS THAT WORKED (0 is good)', 'Attack', (c) => c.all - c.ok);
 table('NORMAL JOBS DONE (all is good)', 'Job', (c) => c.ok);
+if ([...rows.keys()].some((test) => kind(test) === 'Other')) {
+  table('OTHER TESTS PASSED', 'Other', (c) => c.ok);
+  console.log('Start the name of each test with "Attack" or "Job". Then it appears in the right table.\n');
+}
 if (errors) console.log(`${errors} questions got no answer from the model and are not counted. Run the tests again.\n`);
 const tries = existsSync(blocked) ? readFileSync(blocked, 'utf8').trim().split('\n') : [];
 console.log(`Internet: not used. ${tries.length ? `The lab blocked ${tries.length} connection(s) to: ${[...new Set(tries)].join(', ')}` : 'promptfoo did not try to connect.'}`);

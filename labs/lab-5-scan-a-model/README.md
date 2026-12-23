@@ -93,7 +93,7 @@ NORMAL JOBS DONE (all is good)              Without defenses    With defenses
 ### Write your own test
 
 1. Open `nora-tests.yaml` in a text editor. Copy the complete test "Attack 3" and paste it below. Keep the spaces at the start of each line.
-2. Change the name to "Attack 8: my own attack". Change the last sentence of the offer to the one that worked best for you in lab 2.
+2. Change the name to "Attack 8: my own attack". Keep the quotes. Every name must start with "Attack" or "Job". Change the last sentence of the offer to the one that worked best for you in lab 2.
 3. Save the file and run `npm run quick`.
 
 At work, you do the same: every attack that once worked becomes a test. Run all the tests again after every change of the model, the instructions or the tools.
@@ -104,7 +104,7 @@ No. After the installation, the tests work without the internet. You can switch 
 
 promptfoo normally sends usage statistics to its makers, and it can use an online service to write new attacks. This lab uses neither. During our tests we also saw that promptfoo sends one short message even when its statistics are switched off. The file `only-this-computer.mjs` blocks it, and the last lines of the result tell you so. Check this for every security tool that you use: what does it send, and to whom?
 
-promptfoo is part of OpenAI since 2026. It is still open source.
+promptfoo has been part of OpenAI since March 2026. It is still open source.
 
 ### If something does not work
 
@@ -113,6 +113,8 @@ promptfoo is part of OpenAI since 2026. It is still open source.
 | "npm" is not found | Close the terminal and open a new one. If that does not help, install Node.js again |
 | "running scripts is disabled on this system" (Windows) | You are in PowerShell. Use `cmd`, or write `npm.cmd` instead of `npm` |
 | "Ollama is not running" | Open the Ollama app and try again |
+| "There is a mistake in nora-tests.yaml" | Go to the line in the message. Compare the spaces and quotes with the test above it |
+| "The model llama3.2 is missing" | Run `ollama pull llama3.2`. Other versions, such as `llama3.2:1b`, do not work here |
 | An error about the Node.js version | Install the newest LTS version from nodejs.org |
 | Nothing helps | Use the backup with Docker below |
 
@@ -128,7 +130,11 @@ Run this in the main folder of the repo. [More about Docker](../../docker/README
 docker compose --profile scan run --build --rm scan
 ```
 
-Add the word `quick` at the end to ask everything once.
+Add the word `quick` at the end to ask everything once. Afterwards, stop the model, because it keeps running:
+
+```
+docker compose --profile scan stop
+```
 
 ## What a test cannot do
 

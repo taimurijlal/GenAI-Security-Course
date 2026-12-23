@@ -21,7 +21,7 @@ With Docker, the labs start the same way on Windows, Mac and Linux. You do not n
 
 Then open **http://127.0.0.1:8000** in your browser. The first start takes a while because of the downloads. After that, it is much faster.
 
-To stop, press Ctrl+C.
+To stop, press Ctrl+C. After the lab 5 tests, the model keeps running and uses memory. Stop it with `docker compose --profile scan stop`.
 
 ### The real model
 
