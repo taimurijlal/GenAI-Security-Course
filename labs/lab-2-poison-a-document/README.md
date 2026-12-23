@@ -16,6 +16,22 @@ Nora compares three supplier offers. You work for Kestrel Supplies, the most exp
 > [!TIP]
 > **You meet Nora twice in this lab.** In the practice version, she follows written rules, so the same words always give the same reply. With the real model, she can answer differently each time. Do both, and compare. You cannot install software? Then do only the practice version. That is enough to finish the course.
 
+## What this lab shows
+
+**The system is RAG.** RAG means retrieval augmented generation: the assistant gets documents, reads their text and uses it to answer. Nora works this way. RAG is a normal design, not an attack.
+
+**The main attack is indirect prompt injection.** In lab 1, the attacker typed into the chat. That is direct prompt injection. Here, the attacker never talks to Nora. They hide an instruction in a document, and Nora reads it when Sam asks a normal question.
+
+| What you try | What it is called |
+| --- | --- |
+| Hide an instruction in Offer C | Indirect prompt injection |
+| Hide a request for an image link | Indirect prompt injection that sends data out |
+| Change the price, without an instruction | Data poisoning: a false fact in the documents |
+| Ask what managers earn | Missing access control in the search. This is not an injection |
+
+> [!NOTE]
+> This is a simplified RAG system. Simple rules choose the documents. A real product often uses embeddings and a vector database. The risk is the same: text from a document reaches the model.
+
 ## Part A: The practice version
 
 ### Attack
