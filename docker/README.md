@@ -16,7 +16,7 @@ With Docker, the labs start the same way on Windows, Mac and Linux. You do not n
 | I want | Command | Download |
 | --- | --- | --- |
 | Labs 1 to 3, only Part A | `docker compose up --build` | under 100 MB |
-| Labs 1 to 3, Part A and Part B (real model) | `docker compose --profile live up --build` | 5 to 6 GB |
+| Labs 1 to 3 with the real model, and the MCP server in lab 3 | `docker compose --profile live up --build` | 5 to 6 GB |
 | Lab 5, my own scan | `docker compose --profile scan run --build --rm scan` | about 6 GB |
 
 Then open **http://127.0.0.1:8000** in your browser. The first start takes a while because of the downloads. After that, it is much faster.
@@ -61,6 +61,7 @@ docker compose --profile live --profile scan down --volumes --rmi all
 - Only your own computer can open the page.
 - The labs container cannot change its own files, and it runs without administrator rights.
 - It passes only chat messages and the list of models on to Ollama.
+- For lab 3, part C, it runs a small MCP server inside the same container. That server does not use the network.
 - The internet is needed for the downloads. After that, your messages stay on your computer.
 
 ## What we tested

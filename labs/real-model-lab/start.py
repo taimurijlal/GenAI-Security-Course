@@ -16,6 +16,9 @@ from functools import partial
 from http.server import SimpleHTTPRequestHandler, ThreadingHTTPServer
 from pathlib import Path
 
+sys.dont_write_bytecode = True  # do not leave extra files in the folder
+import mcp_client
+
 MODEL = "llama3.2"
 
 
@@ -44,6 +47,21 @@ class Handler(SimpleHTTPRequestHandler):
             self.wfile.write(data)
         else:
             super().do_GET()
+
+    def do_POST(self):  # lab 3, part C: pass one request on to the MCP server
+        size = self.headers.get("Content-Length", "")
+        # Other websites cannot send this content type here without permission.
+        if self.path != "/mcp" or self.headers.get_content_type() != "application/json" \
+                or not size.isdecimal() or int(size) > mcp_client.MAX_BODY:
+            self.close_connection = True
+            return self.send_error(400)
+        status, answer = mcp_client.handle(self.rfile.read(int(size)))
+        data = json.dumps(answer).encode()
+        self.send_response(status)
+        self.send_header("Content-Type", "application/json")
+        self.send_header("Content-Length", str(len(data)))
+        self.end_headers()
+        self.wfile.write(data)
 
     def log_message(self, *args):
         pass  # keep the terminal quiet

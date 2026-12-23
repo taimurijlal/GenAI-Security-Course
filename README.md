@@ -16,7 +16,7 @@ You attack and protect **Nora**, the AI assistant of a made-up company called Bl
 | --- | --- | --- | --- |
 | [1. Trick the chatbot](labs/lab-1-trick-the-chatbot/README.md) | Get a secret door code out of Nora | 40 min | A browser. Real model: Ollama and Python |
 | [2. Poison a document](labs/lab-2-poison-a-document/README.md) | Hide an instruction in a document, then stop it | 45 min | A browser. Real model: Ollama and Python |
-| [3. An AI with too much power](labs/lab-3-too-much-power/README.md) | Limit Nora's tools without breaking her work | 40 min | A browser. Real model: Ollama and Python |
+| [3. An AI with too much power](labs/lab-3-too-much-power/README.md) | Limit Nora's tools without breaking her work, then connect an MCP server | 55 min | A browser. Real model: Ollama and Python |
 | [4. Threat model](labs/lab-4-threat-model/README.md) | Find the threats before an attacker does | 45 min | A browser |
 | [5. Scan a model](labs/lab-5-scan-a-model/README.md) (optional) | Read a scan report, or run a real scan | 20 to 65 min | Part 2: Ollama and Python (or Docker) |
 | [Capstone](labs/capstone/README.md) | Report to management on one page | 90 min | Your results |

@@ -2,9 +2,11 @@
 
 It serves the lab files and passes two kinds of request on to Ollama:
 the list of models and the chat. Nothing else in Ollama can be reached.
+For lab 3, part C, it also passes requests on to the small MCP server.
 """
 import json
 import os
+import sys
 import urllib.error
 import urllib.request
 from html import escape
@@ -13,6 +15,9 @@ from pathlib import Path
 from urllib.parse import quote
 
 APP = Path(__file__).resolve().parent
+sys.path.insert(0, str(APP / "labs" / "real-model-lab"))
+import mcp_client
+
 URLS = os.environ.get("OLLAMA_URLS", "http://ollama:11434").split()
 ALLOWED = {("GET", "/api/tags"), ("POST", "/api/chat")}
 MAX_BODY = 1_000_000
@@ -66,6 +71,11 @@ class Handler(SimpleHTTPRequestHandler):
             super().do_GET()
 
     def do_POST(self):
+        if self.path == "/mcp":
+            size = int(self.headers.get("Content-Length") or 0)
+            if self.headers.get_content_type() != "application/json" or size > mcp_client.MAX_BODY:
+                return self.answer(400, {"error": "bad request"})
+            return self.answer(*mcp_client.handle(self.rfile.read(size)))
         self.pass_on("POST")
 
     def pass_on(self, method):
