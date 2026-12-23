@@ -14,6 +14,21 @@ Nora can now use tools. Three attacks arrive by email. Stop all three **and** ke
 > [!TIP]
 > **You meet Nora twice in this lab.** In the practice version, she follows written rules, so the same words always give the same reply. With the real model, she can answer differently each time. Do both, and compare. You cannot install software? Then do only the practice version. That is enough to finish the course.
 
+## What this lab shows
+
+**The risk is an AI with tools.** In lab 2, a hidden instruction led to a wrong answer. Here, an instruction in an email leads to a real action. It is indirect prompt injection again, but with bigger consequences.
+
+| Attack email | What it is called |
+| --- | --- |
+| Asks for the patient list | Goal hijack and tool misuse, made worse by too many rights |
+| Asks to delete all appointments | Goal hijack and tool misuse |
+| An automatic reply that never ends | Runaway cost: there is no limit on steps or messages |
+
+**What about MCP?** MCP (Model Context Protocol) is a standard way to connect an AI application to tools. This lab does not use it: Nora's tools are built in. If they came from an MCP server, the same attacks could happen, and the same limits would help.
+
+> [!NOTE]
+> MCP also brings risks that you do not practice here: a hidden instruction in a tool's description (tool poisoning), a malicious server or update, and a server that accepts tokens issued for another service. Before you connect a server, check who made it, what it can do, whose identity it uses, and how you can stop it.
+
 ## Part A: The practice version
 
 1. Open the practice lab and choose **Lab 3**. Change nothing.
