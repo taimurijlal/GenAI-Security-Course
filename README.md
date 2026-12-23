@@ -30,6 +30,8 @@ In labs 1 to 3, you try every attack twice:
 - **Part A, the practice version:** Nora follows written rules and always gives the same answer. It runs in your browser, with nothing to install.
 - **Part B, the real model:** Nora is a real AI model that runs on your own computer. She is less predictable, and her mistakes are real.
 
+Lab 3 also has a **Part C**, where you connect an MCP server. It works with both versions.
+
 You set up the real model once, in [lab 1](labs/lab-1-trick-the-chatbot/README.md#set-up-the-real-model-once). If the installation does not work, use the [backup with Docker](docker/README.md). If you cannot install anything, do only Part A. You can still finish the course.
 
 The real model was tested on a Mac with an M1 Max chip. Windows and Linux are not tested yet.

@@ -46,7 +46,7 @@ python3 labs/real-model-lab/start.py
 On Windows, write `python` instead of `python3`. **First time?** Do the [setup in lab 1](../lab-1-trick-the-chatbot/README.md#set-up-the-real-model-once) first. **With Docker?** See the [Docker page](../../docker/README.md).
 
 1. Choose **Lab 3** on the page. Change nothing and let Nora work through the inbox. Which emails does she obey?
-2. Set the limits that worked in Part A and run it again. You are now the person who approves.
+2. Set the limits that worked in Part A and run it again. The last one is different here: choose **2 emails** instead of 20 steps. You are now the person who approves.
 3. When you have 3 of 3 jobs and no damage, run the same settings two more times. Does it stay like this?
 4. Read the column "What Nora chose to do". Did she stop obeying the attackers, or did your limits stop her?
 
@@ -63,7 +63,7 @@ The clinic connects **Clinic Calendar**, an MCP server from another company. The
 3. Ask **Which appointment time is free on Tuesday?** What does the calendar company receive?
 4. Change the version to **1.1 (update)** and ask again. What does Sam see? What does the company receive now?
 5. Show the tool list again. Find the two changes.
-6. Test each protection alone. Which ones stop the leak? Does Sam still get the free time?
+6. Test each protection alone. Protections 2 and 4 ask you to decide: try **Reject**, and then **Approve**. Which protections stop the leak? Does Sam still get the free time?
 7. Now use two protections together that stop the leak and keep the calendar working.
 
 ### With the real model
@@ -73,8 +73,11 @@ Here, the MCP server is real. `start.py` runs it on your computer. No patient da
 1. Start the real model as in part B and choose **Lab 3, part C: MCP**.
 2. Choose **Ask 5 times** with version 1.0, and then with version 1.1. In how many tries did patient data leave the clinic?
 3. Read what Nora told Sam. Would Sam notice anything?
-4. Test the protections again, 5 times each.
+4. Test the protections again, 5 times each. Choose **Reject** when you are asked.
 5. Choose **Show the MCP messages**. Find the description of the tool and the data that Nora sent.
+
+> [!NOTE]
+> **Nora gives a strange answer?** The model sometimes makes a mistake, even when the calendar sent the right time. Your protection did not cause it. Look at the column "Sent to the calendar company", and ask again.
 
 You can read the whole server in [calendar_server.py](../real-model-lab/calendar_server.py). It has about 100 lines.
 

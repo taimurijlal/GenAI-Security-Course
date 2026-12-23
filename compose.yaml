@@ -1,7 +1,7 @@
 # Labs in Docker. See docker/README.md
 #
-#   docker compose up --build                   labs 1 to 3, part A (no AI model)
-#   docker compose --profile live up --build    also part B, the real model
+#   docker compose up --build                   labs 1 to 3 without an AI model
+#   docker compose --profile live up --build    also the real model (part B, and part C of lab 3)
 #   docker compose --profile scan run --build --rm scan    lab 5, part 2
 #
 # Only this computer can open the page: the port is bound to 127.0.0.1.

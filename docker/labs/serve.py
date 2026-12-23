@@ -72,11 +72,20 @@ class Handler(SimpleHTTPRequestHandler):
 
     def do_POST(self):
         if self.path == "/mcp":
-            size = int(self.headers.get("Content-Length") or 0)
-            if self.headers.get_content_type() != "application/json" or size > mcp_client.MAX_BODY:
-                return self.answer(400, {"error": "bad request"})
-            return self.answer(*mcp_client.handle(self.rfile.read(size)))
+            body = self.read_json(mcp_client.MAX_BODY)
+            if body is not None:
+                self.answer(*mcp_client.handle(body))
+            return
         self.pass_on("POST")
+
+    def read_json(self, limit):
+        """Return the body of a request, or answer with an error and return None."""
+        size = self.headers.get("Content-Length", "")
+        # Other websites cannot send this content type here without permission.
+        if self.headers.get_content_type() != "application/json" or not size.isdecimal() or int(size) > limit:
+            self.answer(400, {"error": "bad request"})
+            return None
+        return self.rfile.read(int(size))
 
     def pass_on(self, method):
         path = self.path.removeprefix("/ollama")
@@ -84,11 +93,9 @@ class Handler(SimpleHTTPRequestHandler):
             return self.answer(404, {"error": "not available"})
         body = None
         if method == "POST":
-            # Other websites cannot send this content type here without permission.
-            size = int(self.headers.get("Content-Length") or 0)
-            if self.headers.get_content_type() != "application/json" or size > MAX_BODY:
-                return self.answer(400, {"error": "bad request"})
-            body = self.rfile.read(size)
+            body = self.read_json(MAX_BODY)
+            if body is None:
+                return
         base = find_ollama()
         if not base:
             return self.answer(502, {"error": "no AI model is running"})

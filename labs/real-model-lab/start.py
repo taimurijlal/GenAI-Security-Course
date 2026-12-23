@@ -1,4 +1,4 @@
-"""Start the real model for part B of labs 1 to 3.
+"""Start the real model for part B of labs 1 to 3, and for part C of lab 3 (MCP).
 
 Run this in the main folder of the repo (on Windows, write python instead of python3):
 

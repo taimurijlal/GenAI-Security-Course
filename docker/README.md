@@ -4,7 +4,7 @@ Use this if Ollama, Python or garak does not work on your computer. The normal w
 
 With Docker, the labs start the same way on Windows, Mac and Linux. You do not need to install Python, Ollama or garak yourself.
 
-**You do not need Docker for labs 1 to 4.** A web browser is enough. Docker helps with the real model in labs 1 to 3 (Part B) and with lab 5.
+**You do not need Docker for labs 1 to 4.** A web browser is enough. Docker helps with the real model in labs 1 to 3 (Part B, and Part C of lab 3) and with lab 5.
 
 ## Before you start
 
@@ -15,7 +15,7 @@ With Docker, the labs start the same way on Windows, Mac and Linux. You do not n
 
 | I want | Command | Download |
 | --- | --- | --- |
-| Labs 1 to 3, only Part A | `docker compose up --build` | under 100 MB |
+| Labs 1 to 3, only the practice version | `docker compose up --build` | under 100 MB |
 | Labs 1 to 3 with the real model, and the MCP server in lab 3 | `docker compose --profile live up --build` | 5 to 6 GB |
 | Lab 5, my own scan | `docker compose --profile scan run --build --rm scan` | about 6 GB |
 
@@ -66,4 +66,4 @@ docker compose --profile live --profile scan down --volumes --rmi all
 
 ## What we tested
 
-On 22 December 2026, on a Mac with an M1 Max chip and Docker Desktop 4.101: labs 1 to 3, the real model, and the lab 5 scan. The labs container was also built and started for Intel and AMD processors. It has not been tested on a real Windows or Linux computer yet.
+On 22 December 2026, on a Mac with an M1 Max chip and Docker Desktop 4.101: labs 1 to 3, the real model, and the lab 5 scan. On 23 December 2026, we also tested lab 3, part C. The labs container was also built and started for Intel and AMD processors. It has not been tested on a real Windows or Linux computer yet.
