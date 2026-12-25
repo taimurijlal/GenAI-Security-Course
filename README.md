@@ -1,6 +1,6 @@
 # GenAI Security Course: hands-on labs
 
-Companion repo for the **Generative AI - Risk and Cyber Security Masterclass** by Taimur Ijlal.
+Companion repo for the **[Generative AI - Risk and Cyber Security Masterclass](https://www.udemy.com/course/generative-ai-risk-and-cybersecurity-masterclass-2023/?referralCode=462C22A46094F246BF4E)** by Taimur Ijlal.
 
 You attack and protect **Nora**, the AI assistant of a made-up company called Bluefern Clinic. Then you write a threat model and report to management.
 
